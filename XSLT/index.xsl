@@ -183,6 +183,7 @@
                         <xsl:choose>
                             <xsl:when test="$page = 'about'">About Regnum Sinense: the sources behind Atrium Concordiae's historical atlases of China, year by year, in Chinese and English.</xsl:when>
                             <xsl:when test="$page = 'search'">Search Regnum Sinense: the texts, translations, persons, places and terms.</xsl:when>
+                            <xsl:when test="$page = 'atlas'">Regnum Sinense atlas: a map of sites, by category and era. The Atlas section is in perpetual development.</xsl:when>
                             <xsl:when test="$page = 'sources'">Regnum Sinense sources by era and by video: the Zhanguo Zonghengjia Shu, the cultural-region essays, and the videos of Atrium Concordiae with the years they cover.</xsl:when>
                             <xsl:when test="$page = 'video'"><xsl:value-of select="$vid/@title"/>: the sources behind the video, by period.</xsl:when>
                             <xsl:when test="$page = 'gazetteer'">Regnum Sinense gazetteer: the cultural-region essays, Qinghai–Tibet, the Western Regions, the Northeast and Inner Mongolia, by region.</xsl:when>
@@ -193,7 +194,7 @@
                         </xsl:choose>
                     </xsl:attribute>
                 </meta>
-                <title><xsl:value-of select="$site-name"/><xsl:choose><xsl:when test="$page = 'about'">: About</xsl:when><xsl:when test="$page = 'search'">: Search</xsl:when><xsl:when test="$page = 'sources'">: Sources by era and video</xsl:when><xsl:when test="$page = 'library'">: Library</xsl:when><xsl:when test="$page = 'gazetteer'">: Gazetteer</xsl:when><xsl:when test="$page = 'video'"><xsl:text>: </xsl:text><xsl:value-of select="$vid/@title"/></xsl:when><xsl:when test="$page = 'newspaper'"><xsl:text>: </xsl:text><xsl:value-of select="$np/@paper"/><xsl:text> · </xsl:text><xsl:value-of select="$np/@date-en"/></xsl:when><xsl:when test="$year != ''"><xsl:text>: </xsl:text><xsl:value-of select="$this-year/@era"/></xsl:when></xsl:choose></title>
+                <title><xsl:value-of select="$site-name"/><xsl:choose><xsl:when test="$page = 'about'">: About</xsl:when><xsl:when test="$page = 'atlas'">: Atlas</xsl:when><xsl:when test="$page = 'search'">: Search</xsl:when><xsl:when test="$page = 'sources'">: Sources by era and video</xsl:when><xsl:when test="$page = 'library'">: Library</xsl:when><xsl:when test="$page = 'gazetteer'">: Gazetteer</xsl:when><xsl:when test="$page = 'video'"><xsl:text>: </xsl:text><xsl:value-of select="$vid/@title"/></xsl:when><xsl:when test="$page = 'newspaper'"><xsl:text>: </xsl:text><xsl:value-of select="$np/@paper"/><xsl:text> · </xsl:text><xsl:value-of select="$np/@date-en"/></xsl:when><xsl:when test="$year != ''"><xsl:text>: </xsl:text><xsl:value-of select="$this-year/@era"/></xsl:when></xsl:choose></title>
                 <style><xsl:value-of select="$css" disable-output-escaping="yes"/><xsl:value-of select="replace(unparsed-text('../css/font-cjk.css'), 'FONTROOT/', $root)" disable-output-escaping="yes"/></style>
             </head>
             <body>
@@ -204,6 +205,7 @@
                     <div class="navbar">
                         <a href="{$root}index.html">Home</a>
                         <a href="{$root}about.html">About</a>
+                        <a href="{$root}atlas.html">Atlas</a>
                         <xsl:if test="$year != ''"><a href="index.html"><xsl:value-of select="$this-year/@era"/></a></xsl:if>
                         <form class="search" action="{$root}search.html" method="get" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the site"/><label class="whole" title="Match English by whole word only"><input type="checkbox" name="w" value="1"/> Whole words</label></form>
                     </div>
@@ -601,6 +603,33 @@
                                     <h1>About</h1>
                                     <hr/>
                                     <xsl:apply-templates select="$about/section"/>
+                                </div>
+                            </xsl:when>
+
+                            <!-- ===== Atlas: the Site Atlas web output (atlas/atlas-map.html) in a frame, under the site's own
+                                 header and navigation; a notice is shown over the page each time it is opened ===== -->
+                            <xsl:when test="$page = 'atlas'">
+                                <div class="atlas-page">
+                                    <h1>Atlas</h1>
+                                    <hr/>
+                                    <div class="atlas-wrap"><iframe src="atlas-map.html" title="Map of sites"></iframe></div>
+                                    <dialog id="atlas-notice" class="notice" aria-labelledby="atlas-notice-title">
+                                        <div class="notice-body">
+                                            <h2 id="atlas-notice-title">Disclaimer</h2>
+                                            <p>The Atlas section is in perpetual development.</p>
+                                            <button type="button" id="atlas-notice-ok">Continue</button>
+                                        </div>
+                                    </dialog>
+                                    <script><xsl:text disable-output-escaping="yes">
+(function () {
+  var d = document.getElementById('atlas-notice');
+  if (!d) return;
+  function shut() { if (typeof d.close === 'function') d.close(); else d.removeAttribute('open'); }
+  if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
+  document.getElementById('atlas-notice-ok').addEventListener('click', shut);
+  d.addEventListener('click', function (e) { if (e.target === d) shut(); });   // a click outside the box
+})();
+</xsl:text></script>
                                 </div>
                             </xsl:when>
 

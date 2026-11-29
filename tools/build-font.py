@@ -3,8 +3,8 @@
 
     python3 tools/build-font.py [output folder]
 
-Scans every XML file under XML/ (texts, notes, authority files, site.xml) for CJK
-characters, subsets the locally installed Noto Serif CJK SC (SIL Open Font License) to
+Scans every XML file under XML/ (texts, notes, authority files, site.xml) and the Atlas
+map (atlas/*.html) for CJK characters, subsets the locally installed Noto Serif CJK SC (SIL Open Font License) to
 those characters, and writes, under the output folder (the folder the pages are built into;
 site/ when none is given):
     fonts/rs-serif-cjk.woff2        regular weight
@@ -26,7 +26,7 @@ CJK = re.compile(r"[⺀-⿟　-〿぀-ゟ゠-ヿ㐀-䶿一-鿿豈-﫿＀-￯\U00
 
 def main():
     chars = set()
-    for f in ROOT.glob("XML/**/*.xml"):
+    for f in list(ROOT.glob("XML/**/*.xml")) + list(ROOT.glob("atlas/*.html")):
         chars.update(CJK.findall(f.read_text(encoding="utf-8")))
     chars.update("　，。、；：？！「」『』（）《》〈〉—…·")
     text = "".join(sorted(chars))

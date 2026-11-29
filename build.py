@@ -122,6 +122,12 @@ def build():
         index.transform_to_file(source_file=str(MANIFEST), output_file=str(out))
         print(f"wrote {out.relative_to(ROOT)}")
 
+        # Atlas: the Site Atlas web output (atlas/atlas-map.html, written into the site further down) framed in a site page
+        out = SITE / "atlas.html"
+        index.set_parameter("page", proc.make_string_value("atlas"))
+        index.transform_to_file(source_file=str(MANIFEST), output_file=str(out))
+        print(f"wrote {out.relative_to(ROOT)}")
+
         # Search (client-side, over search-index.json)
         out = SITE / "search.html"
         index.set_parameter("page", proc.make_string_value("search"))
@@ -184,12 +190,31 @@ def build():
     write_search_index(manifest)
 
     # static assets (newspaper images and the like): assets/<path> -> site/<path>
-    import shutil
+    import re, shutil
     if (ROOT / "assets").is_dir():
         shutil.copytree(ROOT / "assets", SITE, dirs_exist_ok=True)
 
+    # the Atlas map: atlas/atlas-map.html is the Site Atlas web output exactly as exported, so a new export is
+    # dropped in unchanged; it is written into the site with the site's faces set at the file's own hooks
+    # (HOOK 1, font links in <head>; HOOK 2, the --font-body variable). tools/build-font.py reads the same file,
+    # so the Chinese web font holds its characters.
+    atlas_src = ROOT / "atlas" / "atlas-map.html"
+    if atlas_src.exists():
+        page = atlas_src.read_text(encoding="utf-8")
+        faces = "'Ysabeau Office', 'RS Serif CJK', 'Noto Serif SC', 'Noto Serif CJK SC', 'Songti SC', 'SimSun', serif"   # as body in css/style.css
+        links = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Ysabeau%20Office">\n'
+                 '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600">\n'
+                 '<style>' + (ROOT / "css" / "font-cjk.css").read_text(encoding="utf-8").replace("FONTROOT/", "").strip() + '</style>\n')
+        hook1, hook2 = re.compile(r"(<!-- HOOK 1[^\n]*-->\n)"), re.compile(r"(--font-body:)[^;]*;")
+        if len(hook1.findall(page)) != 1 or len(hook2.findall(page)) != 1:
+            raise SystemExit("atlas/atlas-map.html: HOOK 1 or the --font-body variable was not found")
+        page = hook1.sub(lambda m: m.group(1) + links, page, count=1)
+        page = hook2.sub(lambda m: m.group(1) + " " + faces + ";", page, count=1)
+        (SITE / "atlas-map.html").write_text(page, encoding="utf-8")
+        print("wrote atlas-map.html")
+
     # sitemap.xml and robots.txt for search engines
-    pages = sorted(p for p in SITE.rglob("*.html"))
+    pages = sorted(p for p in SITE.rglob("*.html") if p.name != "atlas-map.html")   # the framed map is reached through atlas.html
     urls = []
     for p in pages:
         rel = p.relative_to(SITE).as_posix()
