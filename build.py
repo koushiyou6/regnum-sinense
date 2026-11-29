@@ -197,7 +197,8 @@ def build():
     # the Atlas map: atlas/atlas-map.html is the Site Atlas web output exactly as exported, so a new export is
     # dropped in unchanged; it is written into the site with the site's faces set at the file's own hooks
     # (HOOK 1, font links in <head>; HOOK 2, the --font-body variable). tools/build-font.py reads the same file,
-    # so the Chinese web font holds its characters.
+    # so the Chinese web font holds its characters. The page is also set to open on its built-in outline background,
+    # whatever background the export names; the visitor can still pick the others.
     atlas_src = ROOT / "atlas" / "atlas-map.html"
     if atlas_src.exists():
         page = atlas_src.read_text(encoding="utf-8")
@@ -210,6 +211,11 @@ def build():
             raise SystemExit("atlas/atlas-map.html: HOOK 1 or the --font-body variable was not found")
         page = hook1.sub(lambda m: m.group(1) + links, page, count=1)
         page = hook2.sub(lambda m: m.group(1) + " " + faces + ";", page, count=1)
+        data = re.search(r'<script type="application/json" id="atlas-data">.*?</script>', page, re.S)
+        opened, n = re.subn(r'("basemap"\s*:\s*")[^"]*(")', r"\1outline\2", data.group(0) if data else "", count=1)
+        if n != 1:
+            raise SystemExit("atlas/atlas-map.html: the opening background (basemap) was not found in the data block")
+        page = page[:data.start()] + opened + page[data.end():]
         (SITE / "atlas-map.html").write_text(page, encoding="utf-8")
         print("wrote atlas-map.html")
 
