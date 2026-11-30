@@ -198,14 +198,17 @@ def build():
     # dropped in unchanged; it is written into the site with the site's faces set at the file's own hooks
     # (HOOK 1, font links in <head>; HOOK 2, the --font-body variable). tools/build-font.py reads the same file,
     # so the Chinese web font holds its characters. The page is also set to open on its built-in outline background,
-    # whatever background the export names; the visitor can still pick the others.
+    # whatever background the export names; the visitor can still pick the others. One style rule is added for the
+    # frame: with its title band hidden the page's map body sat in the grid row meant for the title, only as tall as
+    # the rail's content, and left a band of page background under a short rail; the rule gives it the whole frame.
     atlas_src = ROOT / "atlas" / "atlas-map.html"
     if atlas_src.exists():
         page = atlas_src.read_text(encoding="utf-8")
         faces = "'Ysabeau Office', 'RS Serif CJK', 'Noto Serif SC', 'Noto Serif CJK SC', 'Songti SC', 'SimSun', serif"   # as body in css/style.css
         links = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Ysabeau%20Office">\n'
                  '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600">\n'
-                 '<style>' + (ROOT / "css" / "font-cjk.css").read_text(encoding="utf-8").replace("FONTROOT/", "").strip() + '</style>\n')
+                 '<style>' + (ROOT / "css" / "font-cjk.css").read_text(encoding="utf-8").replace("FONTROOT/", "").strip()
+                 + '\n.framed .atlas { grid-template-rows: minmax(0, 1fr); }</style>\n')
         hook1, hook2 = re.compile(r"(<!-- HOOK 1[^\n]*-->\n)"), re.compile(r"(--font-body:)[^;]*;")
         if len(hook1.findall(page)) != 1 or len(hook2.findall(page)) != 1:
             raise SystemExit("atlas/atlas-map.html: HOOK 1 or the --font-body variable was not found")
