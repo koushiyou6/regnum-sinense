@@ -21,7 +21,7 @@
             <head>750 BC</head>
             <p><persName n="265">Marquis Wen of Jin</persName> <span corresp="killed_King_Hui_of_Xie_at_Guo">killed <persName n="259">King Hui of Xie</persName> at <placeName n="300">Guo</placeName></span>.</p>
             <p><persName n="264">Duke Wen of Qin</persName> <span corresp="attacked_the_Rong">attacked the Rong</span> and gathered in the remaining people of Zhou, and his land reached as far as <placeName n="205">Qi</placeName>; the state of Qin presented the land east of Qi to <persName n="257">King Ping of Zhou</persName>.</p>
-            <p><persName n="268">Duke Wu of Zheng</persName> <span corresp="in_the_west_fortified">"in the west fortified</span> <placeName n="311">Yi River</placeName> and <placeName n="312">Jian River</placeName>, in the north reached <placeName n="313">Wu</placeName> and <placeName n="314">Liu</placeName>, bound and yoked the states of <placeName n="315">Wei</placeName> and <placeName n="316">Yu</placeName>, and <placeName n="37">Lu</placeName>, <placeName n="28">Wey</placeName>, <span corresp="Liao"><placeName n="317">Liao</placeName></span> and <placeName n="318">Cai</placeName> came to present themselves".</p>
+            <p><persName n="268">Duke Wu of Zheng</persName> <span corresp="in_the_west_fortified">"in the west fortified</span> <placeName n="236">Yi River</placeName> and <placeName n="312">Jian River</placeName>, in the north reached <placeName n="313">Wu</placeName> and <placeName n="314">Liu</placeName>, bound and yoked the states of <placeName n="315">Wei</placeName> and <placeName n="316">Yu</placeName>, and <placeName n="37">Lu</placeName>, <placeName n="28">Wey</placeName>, <span corresp="Liao"><placeName n="317">Liao</placeName></span> and <placeName n="318">Cai</placeName> came to present themselves".</p>
             <p><span corresp="Fenmao_of_Chu"><persName n="271">Fenmao of Chu</persName></span> <span corresp="won_a_victory_at_Xingxi">won a victory at <placeName n="319">Xingxi</placeName></span> and opened up the land of <term n="300">the Pu</term>.</p>
             <p>When <persName n="270">Marquis Dai of Cai</persName> died, the <term n="14">Heir Apparent</term> <span corresp="Kaofu"><persName n="272">Kaofu</persName></span> succeeded; he is Marquis Xuan of Cai.</p>
             <p><term n="301">The Yangyue</term> peoples poured into the middle and lower reaches of <placeName n="320">Xiangjiang</placeName> (see <title>An Inquiry into the Origins of the Yangyue of Changsha in the Spring and Autumn Period</title>).</p>
@@ -90,6 +90,17 @@
          <div n="13">
             <head>731 BC</head>
             <p>When <persName n="286">Duke Zhuang of Qi</persName> died, his son <span corresp="Lufu"><persName n="287">Lufu</persName></span> succeeded; he is Duke Xi of Qi.</p>
+         </div>
+
+         <div n="14">
+            <head>729 BC</head>
+            <p>When <persName n="273">Duke Xuan of Song</persName> died, he passed the throne to his younger brother, <term n="15">Prince</term> <persName n="288">He</persName>, who is Duke Mu of Song.</p>
+         </div>
+
+         <div n="15">
+            <head>726 BC</head>
+            <p><span corresp="Zhuangbo_of_Quwo_attacked_Yi"><persName n="285">Zhuangbo of Quwo</persName> attacked <placeName n="325">Yi</placeName></span>; <term n="15">Prince</term> <persName n="289">Wan</persName> came to the relief of Yi, and <persName n="290">Xunshu Zhen</persName> pursued the army of <placeName n="321">Quwo</placeName> as far as <placeName n="326">Jiagu</placeName>.</p>
+            <p>The <title>Hou Hanshu, Account of the Western Qiang</title> says: "By the end of <persName n="257">King Ping</persName>'s reign Zhou had sunk into decline. The Rong pressed upon <term n="303">the Xia states</term>, and from <placeName n="327">Longshan</placeName> eastward, as far as <placeName n="236">Yi River</placeName> and <placeName n="237">Luo River</placeName>, there were Rong in place after place. At that time, at the head of <placeName n="181">Wei River</placeName> there were <span corresp="the_Rong_of_Di">the Rong of <placeName n="328">Di</placeName>, <placeName n="329">Huan</placeName>, <placeName n="330">Gui</placeName> and <placeName n="331">Ji</placeName></span>; north of <placeName n="207">Jing River</placeName> there were <term n="304">the Rong of Yiqu</term>; on <span corresp="Luo_River"><placeName n="332">Luo River</placeName></span> there were <term n="305">the Rong of Dali</term>; south of Wei River there were <term n="295">the Li Rong</term>; between Yi River and Luo River there were the Rong of <placeName n="333">Yangju</placeName> and <placeName n="334">Quangao</placeName>; and west of the head of <placeName n="286">Ying River</placeName> there were <term n="306">the Rong of the Man clan</term>."</p>
          </div>
 
       </body>

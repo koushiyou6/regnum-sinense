@@ -27,7 +27,7 @@
             <head>公元前750年</head>
             <p><persName n="265">晋文侯</persName>杀<persName n="259">携惠王</persName>于<placeName n="300">虢</placeName>。</p>
             <p><persName n="264">秦文公</persName>伐戎，收周余民，地至<placeName n="205">岐</placeName>；秦国把岐以东献给<persName n="257">周平王</persName>。</p>
-            <p><persName n="268">郑武公</persName>“西城<placeName n="311">伊</placeName>、<placeName n="312">涧</placeName>，北就<placeName n="313">邬</placeName>、<placeName n="314">刘</placeName>，萦轭<placeName n="315">蒍</placeName>、<placeName n="316">邘</placeName>之国，<placeName n="37">鲁</placeName>、<placeName n="28">卫</placeName>、<placeName n="317">鄝</placeName>、<placeName n="318">蔡</placeName>来见”。</p>
+            <p><persName n="268">郑武公</persName>“西城<placeName n="236">伊</placeName>、<placeName n="312">涧</placeName>，北就<placeName n="313">邬</placeName>、<placeName n="314">刘</placeName>，萦轭<placeName n="315">蒍</placeName>、<placeName n="316">邘</placeName>之国，<placeName n="37">鲁</placeName>、<placeName n="28">卫</placeName>、<placeName n="317">鄝</placeName>、<placeName n="318">蔡</placeName>来见”。</p>
             <p><persName n="271">楚焚(蚡)冒</persName>胜于<placeName n="319">陉隰</placeName>，开拓<term n="300">濮</term>地。</p>
             <p><persName n="270">蔡戴侯</persName>去世，<term n="14">太子</term><persName n="272">考父</persName>继位，即蔡宣侯。</p>
             <p><term n="301">扬越</term>族群涌入<placeName n="320">湘江</placeName>中下游（参《<title>长沙春秋扬越来源探究</title>》）。</p>
@@ -96,6 +96,17 @@
          <div n="13">
             <head>公元前731年</head>
             <p><persName n="286">齐庄公</persName>去世，其子<persName n="287">禄父(甫)</persName>继位，即齐僖公。</p>
+         </div>
+
+         <div n="14">
+            <head>公元前729年</head>
+            <p><persName n="273">宋宣公</persName>去世，传位于其弟<term n="15">公子</term><persName n="288">和</persName>，即宋穆公。</p>
+         </div>
+
+         <div n="15">
+            <head>公元前726年</head>
+            <p><persName n="285">曲沃庄伯</persName>伐<placeName n="325">翼</placeName>，<term n="15">公子</term><persName n="289">万</persName>救翼，<persName n="290">荀叔轸</persName>追击<placeName n="321">曲沃</placeName>军，至<placeName n="326">家谷</placeName>。</p>
+            <p>《<title>后汉书·西羌传</title>》云：“及<persName n="257">平王</persName>之末，周遂陵迟，戎逼<term n="303">诸夏</term>，自<placeName n="327">陇山</placeName>以东，及乎<placeName n="236">伊</placeName>、<placeName n="237">洛</placeName>，往往有戎。于是<placeName n="181">渭</placeName>首有<placeName n="328">狄</placeName>、<placeName n="329">豲</placeName>、<placeName n="330">邽</placeName>、<placeName n="331">冀</placeName>之戎；<placeName n="207">泾</placeName>北有<term n="304">义渠之戎</term>；<placeName n="332">洛川</placeName>有<term n="305">大荔之戎</term>；渭南有<term n="295">骊戎</term>；伊、洛间有<placeName n="333">杨拒</placeName>、<placeName n="334">泉皋</placeName>之戎；<placeName n="286">颍</placeName>首以西有<term n="306">蛮氏之戎</term>。”</p>
          </div>
 
       </body>

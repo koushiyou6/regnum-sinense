@@ -2191,13 +2191,6 @@
                <note xml:lang="eng">the place where King Ping was set up, in the Xinian of the Tsinghua slips; taken by some as the Zhou capital and by others as a place of that name in Jin.</note>
             </place>
 
-            <place n="311">
-               <placeName><settlement type="river">Yi River 伊</settlement></placeName>
-               <country/><region></region>
-               <location><geo/></location>
-               <note xml:lang="eng">Yi River 伊水, which joins Luo River east of Luoyang, at Yanshi, Henan.</note>
-            </place>
-
             <place n="312">
                <placeName><settlement type="river">Jian River 涧</settlement></placeName>
                <country/><region></region>
@@ -2294,6 +2287,69 @@
                <country/><region>Jin</region>
                <location><geo/></location>
                <note xml:lang="eng">the seat of the Marquises of Jin. The Suoyin: Yicheng 翼城, east of Jiangyi County in Pingyang; modern Yicheng, Linfen, Shanxi.</note>
+            </place>
+
+            <place n="326">
+               <placeName><settlement type="place">Jiagu 家谷</settlement></placeName>
+               <country/><region>Jin</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a valley near Yi. The Shuijing zhu, which quotes the Bamboo Annals for it under Hui River 浍水, has a stream that rises in the valley and flows north-west into Hui River at Huijiao 浍交, below Yi; south of Hui River, about the border of modern Yicheng and Jiangxian, Shanxi.</note>
+            </place>
+
+            <place n="327">
+               <placeName><settlement type="mountain">Longshan 陇山</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the range that divides the Wei valley from the lands to its west, the Longdi 陇坻 of the Han texts; the modern Longshan, the southern Liupan range, on the border of Shaanxi and Gansu.</note>
+            </place>
+
+            <place n="328">
+               <placeName><settlement type="place">Di 狄</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a seat of the Rong at the head of Wei River. Li Xian: Didao 狄道, the Han County at modern Lintao, Dingxi, Gansu.</note>
+            </place>
+
+            <place n="329">
+               <placeName><settlement type="place">Huan 豲</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a seat of the Rong at the head of Wei River. Li Xian: Huandao 豲道, the Han County south-east of modern Longxi, Dingxi, Gansu.</note>
+            </place>
+
+            <place n="330">
+               <placeName><settlement type="place">Gui 邽</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a seat of the Rong at the head of Wei River. Li Xian: Shanggui 上邽 County; modern Tianshui, Gansu.</note>
+            </place>
+
+            <place n="331">
+               <placeName><settlement type="place">Ji 冀</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a seat of the Rong at the head of Wei River. Li Xian: Ji County 冀县; east of modern Gangu, Tianshui, Gansu.</note>
+            </place>
+
+            <place n="332">
+               <placeName><settlement type="river">Luo River 洛川</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the Luo River of Shaanxi, which flows south through the north of the province into Wei River near modern Dali; Li Xian: 洛川 is Luo River 洛水. Not the Luo River of Luoyang.</note>
+            </place>
+
+            <place n="333">
+               <placeName><settlement type="settlement">Yangju 杨拒</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of the Rong between Yi River and Luo River; written 扬拒 in the Zuozhuan, under Duke Xi's eleventh year, where Du Yu calls it a settlement of the Rong and does not place it; south-west of modern Luoyang, Henan.</note>
+            </place>
+
+            <place n="334">
+               <placeName><settlement type="settlement">Quangao 泉皋</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of the Rong between Yi River and Luo River, named in the Zuozhuan under Duke Xi's eleventh year; Du Yu: north of Yique there is a Quan Pavilion 泉亭; south-west of modern Luoyang, Henan.</note>
             </place>
 
 </listPlace>

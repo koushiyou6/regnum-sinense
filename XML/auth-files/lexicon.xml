@@ -1795,6 +1795,30 @@
                <sense n="1"><def>the non-Zhou peoples of the north in the transmitted texts; also written 翟.</def></sense><note/></entry>
          </superEntry>
 
+         <superEntry n="303">
+            <entry xml:lang="zho"><form><orth>诸夏</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Xia states</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>the states of the Zhou order, as distinct from the Rong, the Di, the Man and the Yi; literally "the many Xia".</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="304">
+            <entry xml:lang="zho"><form><orth>义渠之戎</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Rong of Yiqu</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a Rong people north of Jing River. Li Xian: Yiqu County belonged to Beidi Commandery; north-west of modern Ningxian, Qingyang, Gansu.</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="305">
+            <entry xml:lang="zho"><form><orth>大荔之戎</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Rong of Dali</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a Rong people on the Luo River of Shaanxi. Li Xian: Dali was an old Rong state, which Qin took and renamed Linjin 临晋, the Fortress of Tongzhou; modern Dali, Weinan, Shaanxi.</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="306">
+            <entry xml:lang="zho"><form><orth>蛮氏之戎</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Rong of the Man clan</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a Rong people west of the head of Ying River, the 蛮氏 of the Zuozhuan. Du Yu: a branch of the Rong, with Mancheng 蛮城 south-east of Xincheng County in Henan; south-east of modern Ruyang, Luoyang, Henan.</def></sense><note/></entry>
+         </superEntry>
+
       </body>
    </text>
 </TEI>

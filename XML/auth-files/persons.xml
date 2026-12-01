@@ -2048,6 +2048,27 @@
                <listEvent><event><p>731 BC</p></event></listEvent>
             </person>
 
+            <person n="288">
+               <persName><name>Duke Mu of Song 宋穆公</name><roleName>Duke of Song</roleName><forename/><nameLink/><surname/><addName>和; 公子和; 穆公; 缪公</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>Duke of Song, younger brother and successor of Duke Xuan; personal name He 和. The Chunqiu Gongyang Zhuan writes his title 缪公.</p></note>
+               <listEvent><event><p>729 BC</p></event></listEvent>
+            </person>
+
+            <person n="289">
+               <persName><name>Prince Wan 公子万</name><roleName>Prince of Jin</roleName><forename/><nameLink/><surname/><addName>万</addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>A Prince of Jin, on the side of Yi against Quwo; known only from the Bamboo Annals.</p></note>
+               <listEvent><event><p>726 BC</p></event></listEvent>
+            </person>
+
+            <person n="290">
+               <persName><name>Xunshu Zhen 荀叔轸</name><roleName></roleName><forename/><nameLink/><surname/><addName>荀叔</addName><genName/></persName>
+               <nationality>Xun</nationality>
+               <note xml:lang="eng"><p>Zhen 轸, Xunshu, of Xun 荀; on the side of Yi against Quwo. Known only from the Bamboo Annals.</p></note>
+               <listEvent><event><p>726 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>
