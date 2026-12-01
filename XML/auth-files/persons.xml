@@ -1957,6 +1957,48 @@
                <listEvent><event><p>747 BC</p></event></listEvent>
             </person>
 
+            <person n="275">
+               <persName><name>Marquis Zhao of Jin 晋昭侯</name><roleName>Marquis of Jin</roleName><forename/><nameLink/><surname/><addName>伯; 昭侯</addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>Marquis of Jin, son and successor of Marquis Wen; personal name Bo 伯.</p></note>
+               <listEvent><event><p>746 BC</p></event></listEvent>
+            </person>
+
+            <person n="276">
+               <persName><name>Huanshu of Quwo 曲沃桓叔</name><roleName>Lord of Quwo</roleName><forename/><nameLink/><surname/><addName>成师; 桓叔</addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>Lord of Quwo, younger brother of Marquis Wen of Jin; personal name Chengshi 成师, styled Huanshu 桓叔.</p></note>
+               <listEvent><event><p>745 BC</p></event></listEvent>
+            </person>
+
+            <person n="277">
+               <persName><name>Duke Wen of Chen 陈文公</name><roleName>Duke of Chen</roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Chen</nationality>
+               <note xml:lang="eng"><p>Duke of Chen, son and successor of Duke Ping; personal name Yu 圉.</p></note>
+               <listEvent><event><p>745 BC</p></event></listEvent>
+            </person>
+
+            <person n="278">
+               <persName><name>Duke Huan of Chen 陈桓公</name><roleName>Duke of Chen</roleName><forename/><nameLink/><surname/><addName>鲍; 桓公</addName><genName/></persName>
+               <nationality>Chen</nationality>
+               <note xml:lang="eng"><p>Duke of Chen, eldest son and successor of Duke Wen; personal name Bao 鲍.</p></note>
+               <listEvent><event><p>745 BC</p></event></listEvent>
+            </person>
+
+            <person n="279">
+               <persName><name>Duke Zhuang of Zheng 郑庄公</name><roleName>Duke of Zheng</roleName><forename/><nameLink/><surname/><addName>寤生; 庄公</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>Duke of Zheng, son and successor of Duke Wu; personal name Wusheng 寤生.</p></note>
+               <listEvent><event><p>744 BC</p></event></listEvent>
+            </person>
+
+            <person n="280">
+               <persName><name>Taishu of Jing Fortress 京城太叔</name><roleName></roleName><forename/><nameLink/><surname/><addName>段; 太叔; 叔段; 共叔段; 京城大叔</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>Younger brother of Duke Zhuang of Zheng, personal name Duan 段; enfeoffed at Jing and styled Taishu 太叔, the Gongshu Duan 共叔段 of the Zuozhuan.</p></note>
+               <listEvent><event><p>743 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

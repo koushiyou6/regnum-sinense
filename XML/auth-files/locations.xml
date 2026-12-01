@@ -2261,6 +2261,20 @@
                <note xml:lang="eng">the river of Hunan, flowing north past Changsha into Dongting Lake.</note>
             </place>
 
+            <place n="321">
+               <placeName><settlement type="settlement">Quwo 曲沃</settlement></placeName>
+               <country/><region>Jin</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Jin. The Suoyin: a County of Hedong, renamed Wenxi 闻喜 by Emperor Wu of Han; modern Wenxi, Yuncheng, Shanxi.</note>
+            </place>
+
+            <place n="322">
+               <placeName><settlement type="settlement">Jing 京</settlement></placeName>
+               <country/><region>Zheng</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Zheng (Jia Kui, Du Yu); Du Yu: Jing County in Xingyang; modern Xingyang, Zhengzhou, Henan.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>

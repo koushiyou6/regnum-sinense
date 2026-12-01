@@ -38,6 +38,27 @@
             <p>Note: the <title>Shiji, Hereditary House of Chu</title> mistakenly <span corresp="reverses_the_order">reverses the order</span> of the reigns of Fenmao and Xiao'ao; it is corrected here in accordance with the <title>Chu Ju</title> of the Chu slips.</p>
          </div>
 
+         <div n="4">
+            <head>746 BC</head>
+            <p>When <persName n="265">Marquis Wen of Jin</persName> died, the <term n="14">Heir Apparent</term> <persName n="275">Bo</persName> succeeded; he is Marquis Zhao of Jin.</p>
+         </div>
+
+         <div n="5">
+            <head>745 BC</head>
+            <p><persName n="275">Marquis Zhao of Jin</persName> enfeoffed his uncle <persName n="276">Chengshi</persName> at <placeName n="321">Quwo</placeName>; he is Huanshu of Quwo.</p>
+            <p>When <persName n="277">Duke Wen of Chen</persName> died, the <term n="14">Heir Apparent</term> <persName n="278">Bao</persName> succeeded; he is Duke Huan of Chen.</p>
+         </div>
+
+         <div n="6">
+            <head>744 BC</head>
+            <p>When <persName n="268">Duke Wu of Zheng</persName> died, the <term n="14">Heir Apparent</term> <persName n="279">Wusheng</persName> succeeded; he is Duke Zhuang of Zheng.</p>
+         </div>
+
+         <div n="7">
+            <head>743 BC</head>
+            <p><persName n="279">Duke Zhuang of Zheng</persName> enfeoffed his younger brother <persName n="280">Duan</persName> at <placeName n="322">Jing</placeName>, and he was styled <span corresp="Taishu_of_Jing_Fortress">Taishu of Jing <term n="12">Fortress</term></span>.</p>
+         </div>
+
       </body>
    </text>
 </TEI>

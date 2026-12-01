@@ -44,6 +44,27 @@
             <p>注：《<title>史记·楚世家</title>》误将蚡冒、宵敖在位的先后顺序颠倒，今依照楚简《<title>楚居</title>》进行更正。</p>
          </div>
 
+         <div n="4">
+            <head>公元前746年</head>
+            <p><persName n="265">晋文侯</persName>去世，<term n="14">太子</term><persName n="275">伯</persName>继位，即晋昭侯。</p>
+         </div>
+
+         <div n="5">
+            <head>公元前745年</head>
+            <p><persName n="275">晋昭侯</persName>封其叔父<persName n="276">成师</persName>于<placeName n="321">曲沃</placeName>，即曲沃桓叔。</p>
+            <p><persName n="277">陈文公</persName>去世，<term n="14">太子</term><persName n="278">鲍</persName>继位，即陈桓公。</p>
+         </div>
+
+         <div n="6">
+            <head>公元前744年</head>
+            <p><persName n="268">郑武公</persName>去世，<term n="14">太子</term><persName n="279">寤生</persName>继位，即郑庄公。</p>
+         </div>
+
+         <div n="7">
+            <head>公元前743年</head>
+            <p><persName n="279">郑庄公</persName>封弟<persName n="280">段</persName>于<placeName n="322">京</placeName>，号京<term n="12">城</term>太叔。</p>
+         </div>
+
       </body>
    </text>
 </TEI>
