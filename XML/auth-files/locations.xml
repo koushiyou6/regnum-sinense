@@ -2275,6 +2275,20 @@
                <note xml:lang="eng">a settlement of Zheng (Jia Kui, Du Yu), also called Jingcheng 京城; Du Yu: Jing County in Xingyang; modern Xingyang, Zhengzhou, Henan.</note>
             </place>
 
+            <place n="323">
+               <placeName><settlement type="river">Feng River 丰</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">Feng River 丰水, the modern Fenghe 沣河, which flows north past Feng and Hao into Wei River, south-west of modern Xi'an, Shaanxi.</note>
+            </place>
+
+            <place n="324">
+               <placeName><settlement type="mountain">Nanshan 南山</settlement></placeName>
+               <country/><region>Qin</region>
+               <location><geo/></location>
+               <note xml:lang="eng">the hills south of Yong in the Zhengyi's account. The Kuodizhi puts the great catalpa on Cangshan 仓山, ten li south of Chencang County in Qizhou; modern Baoji, Shaanxi.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>

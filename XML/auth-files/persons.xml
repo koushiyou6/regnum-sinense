@@ -1999,6 +1999,34 @@
                <listEvent><event><p>743 BC</p></event></listEvent>
             </person>
 
+            <person n="281">
+               <persName><name>King Wu of Chu 楚武王</name><roleName>Ruler of Chu</roleName><forename/><nameLink/><surname/><addName>武王; 熊通; 熊达; 酓</addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>Ruler of Chu, the King Wu 武王 of the texts, named Xiong Tong 熊通 in the Shiji; the Chu Ju of the Tsinghua slips writes his name 酓.</p></note>
+               <listEvent><event><p>741 BC</p></event></listEvent>
+            </person>
+
+            <person n="282">
+               <persName><name>Panfu 潘父</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>A great minister of Jin.</p></note>
+               <listEvent><event><p>739 BC</p></event></listEvent>
+            </person>
+
+            <person n="283">
+               <persName><name>Marquis Xiao of Jin 晋孝侯</name><roleName>Marquis of Jin</roleName><forename/><nameLink/><surname/><addName>平; 孝侯</addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>Marquis of Jin, son of Marquis Zhao; personal name Ping 平.</p></note>
+               <listEvent><event><p>739 BC</p></event></listEvent>
+            </person>
+
+            <person n="284">
+               <persName><name>Duke Huan of Wey 卫桓公</name><roleName>Duke of Wey</roleName><forename/><nameLink/><surname/><addName>完; 桓公</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>Duke of Wey, son and successor of Duke Zhuang; personal name Wan 完.</p></note>
+               <listEvent><event><p>735 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

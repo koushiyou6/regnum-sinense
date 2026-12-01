@@ -59,6 +59,24 @@
             <p><persName n="279">Duke Zhuang of Zheng</persName> enfeoffed his younger brother <persName n="280">Duan</persName> at <placeName n="322">Jing</placeName>, and he was styled <span corresp="Taishu_of_Jingcheng">Taishu of Jingcheng</span>.</p>
          </div>
 
+         <div n="8">
+            <head>741 BC</head>
+            <p>Note: at this time <persName n="281">King Wu of Chu</persName> had not yet taken the title of king, so he is called here by his clan-name and personal name, following the <title>Chu Ju</title> of the <term n="241">Tsinghua slips</term>. Among the transmitted texts the <title>Shiji</title> writes "Xiong Tong" (熊通); the <title>Shizu Pu</title> and the <title>Zuozhuan Zhu</title> write <span corresp="Xiong_Da">"Xiong Da"</span> (熊达). In the graph "" of the Chu slips, the 舌 (she) in the upper part of its left half serves to show the sound (see Sun Gang and Li Yao, <title>A Tentative Account of 达 in the Qi and Chu Scripts of the Warring States</title>). In Old Chinese 舌 is a word of the Yue 月 rhyme group with the Chuan 船 initial, and 达 (da) a word of the Yue 月 rhyme group with the Ding 定 initial, so scholars hold that "" and 达 are close in sound and stand as loans for each other; and 达 and 通 (tong) are interchangeable in the texts as words of the same meaning.</p>
+            <p>Xiong Tong of Chu (King Wu) <span corresp="took_the_place_of">took the place of</span> <persName n="274">Xiao'ao Xiong Lu</persName>.</p>
+            <p>Note: the <title>Shiji, Hereditary House of Chu</title> says: "<persName n="271">Fenmao</persName>'s younger brother Xiong Tong murdered Fenmao's son and set himself up in his place; he is King Wu of Chu." From the <title>Chu Ju</title> of the Chu slips, however, it can be seen that the <title>Shiji</title> mistakenly reverses the order of the reigns of Fenmao and Xiao'ao. Whether the one King Wu of Chu murdered was Fenmao's son or Xiao'ao's son is not yet known.</p>
+         </div>
+
+         <div n="9">
+            <head>739 BC</head>
+            <p><persName n="282">Panfu</persName>, a <term n="67">Grand Master</term> of <placeName n="123">Jin</placeName>, <span corresp="murdered_Marquis_Zhao_of_Jin">murdered <persName n="275">Marquis Zhao of Jin</persName></span> and welcomed <persName n="276">Huanshu of Quwo</persName> to set him up as ruler; the men of Jin attacked Huanshu, who was defeated and fled to <placeName n="321">Quwo</placeName>; the men of Jin put Panfu to death and together set up <persName n="283">Ping</persName>, the son of Marquis Zhao; he is Marquis Xiao of Jin.</p>
+            <p>Qin felled the great catalpa of <placeName n="324">Nanshan</placeName>; <span corresp="the_great_bull_of_Feng_River">the great bull of <placeName n="323">Feng River</placeName></span>.</p>
+         </div>
+
+         <div n="10">
+            <head>735 BC</head>
+            <p>When <persName n="267">Duke Zhuang of Wey</persName> died, the <term n="14">Heir Apparent</term> <persName n="284">Wan</persName> succeeded; he is Duke Huan of Wey.</p>
+         </div>
+
       </body>
    </text>
 </TEI>
