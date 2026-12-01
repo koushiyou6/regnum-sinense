@@ -2289,6 +2289,13 @@
                <note xml:lang="eng">the hills south of Yong in the Zhengyi's account. The Kuodizhi puts the great catalpa on Cangshan 仓山, ten li south of Chencang County in Qizhou; modern Baoji, Shaanxi.</note>
             </place>
 
+            <place n="325">
+               <placeName><settlement type="city">Yi 翼</settlement></placeName>
+               <country/><region>Jin</region>
+               <location><geo/></location>
+               <note xml:lang="eng">the seat of the Marquises of Jin. The Suoyin: Yicheng 翼城, east of Jiangyi County in Pingyang; modern Yicheng, Linfen, Shanxi.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>

@@ -1789,6 +1789,12 @@
                <sense n="1"><def>a branch of the Yue peoples of the south.</def></sense><note/></entry>
          </superEntry>
 
+         <superEntry n="302">
+            <entry xml:lang="zho"><form><orth>狄</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Di</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>the non-Zhou peoples of the north in the transmitted texts; also written 翟.</def></sense><note/></entry>
+         </superEntry>
+
       </body>
    </text>
 </TEI>

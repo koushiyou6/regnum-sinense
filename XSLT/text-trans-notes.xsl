@@ -261,6 +261,21 @@
                         <h2 id="text">Text and Translation</h2>
                         <!-- the brackets of this source, as subcategories; translated ones link to their page (or section) -->
                         <xsl:choose>
+                            <!-- a by-year source (strip="neighbours" on its document): only the years on either side, and a way to the full list -->
+                            <xsl:when test="$manifest-doc/@strip = 'neighbours' and $bracket != ''">
+                                <xsl:variable name="b" select="xs:integer($bracket)"/>
+                                <xsl:variable name="all" select="$manifest-doc/*:bracket"/>
+                                <p class="pager" id="skip">
+                                    <xsl:if test="$b gt 1 and exists($trans//body/div[@n = string($b - 1)][p or ab or head])">
+                                        <a class="prev" href="{$b - 1}.html">← <xsl:value-of select="$all[$b - 1]/@en"/></a>
+                                    </xsl:if>
+                                    <span class="current"><xsl:value-of select="$all[$b]/@en"/></span>
+                                    <xsl:if test="exists($all[$b + 1]) and exists($trans//body/div[@n = string($b + 1)][p or ab or head])">
+                                        <a class="next" href="{$b + 1}.html"><xsl:value-of select="$all[$b + 1]/@en"/> →</a>
+                                    </xsl:if>
+                                    <a class="all" href="{$year-href}">All years</a>
+                                </p>
+                            </xsl:when>
                             <xsl:when test="$manifest-doc">
                                 <ul class="sections" id="skip">
                                     <xsl:for-each select="$manifest-doc/*:bracket">

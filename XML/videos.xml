@@ -45,8 +45,10 @@
          </document>
       </section>
       <section id="dongzhou" label="东周" en="Eastern Zhou">
-         <!-- from 750 BC the entries are by year: one <bracket> per year, its regnal year(s) as <regnal n="N"> -->
-         <document dir="videos/zhou/dongzhou" label="History of the Zhou Dynasty">
+         <!-- from 750 BC the entries are by year: one <bracket> per year, its regnal year(s) as <regnal n="N">.
+              strip="neighbours": a page shows only the years on either side of it and a link to the full list,
+              in place of the list of every entry -->
+         <document dir="videos/zhou/dongzhou" label="History of the Zhou Dynasty" strip="neighbours">
             <bracket en="750 BC">公元前750年</bracket>
             <regnal n="1" en="21st year of King Ping of Zhou">周平王二十一年</regnal>
             <bracket en="748 BC">公元前748年</bracket>
@@ -69,6 +71,8 @@
             <regnal n="10" en="36th year of King Ping of Zhou">周平王三十六年</regnal>
             <bracket en="733 BC">公元前733年</bracket>
             <regnal n="11" en="38th year of King Ping of Zhou">周平王三十八年</regnal>
+            <bracket en="732 BC">公元前732年</bracket>
+            <regnal n="12" en="39th year of King Ping of Zhou">周平王三十九年</regnal>
          </document>
       </section>
    </video>

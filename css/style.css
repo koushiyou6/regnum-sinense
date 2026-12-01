@@ -689,3 +689,10 @@ dialog.notice p { margin: 0 0 1.3em; text-align: center; font-size: 1.05em; }
 dialog.notice button { font-family: 'Ysabeau Office', serif; font-size: 1em; padding: .4em 1.4em; border: 1px solid var(--accent); border-radius: 3px; background: var(--band); color: var(--ink); cursor: pointer; }
 dialog.notice button:hover { background: var(--accent); color: #fff; }
 dialog.notice button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* a by-year source: the years on either side of the page, in place of the list of every entry */
+p.pager { display: flex; justify-content: center; align-items: baseline; flex-wrap: wrap; gap: .4em 1.8em; margin: .6em 0 1.8em; }
+p.pager a { color: var(--accent); text-decoration: none; }
+p.pager a:hover { color: var(--pers); }
+p.pager .current { font-weight: 600; }
+p.pager .all { font-size: .9em; }

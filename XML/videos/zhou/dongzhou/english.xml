@@ -82,6 +82,11 @@
             <p>When <persName n="276">Huanshu of Quwo</persName> died, his son <span corresp="Shan"><persName n="285">Shan</persName></span> succeeded; he is Zhuangbo of Quwo.</p>
          </div>
 
+         <div n="12">
+            <head>732 BC</head>
+            <p><span corresp="The_Di_attacked_Jin"><term n="302">The Di</term> attacked <placeName n="123">Jin</placeName></span> and came as far as the outskirts of <placeName n="325">Yi</placeName>.</p>
+         </div>
+
       </body>
    </text>
 </TEI>
