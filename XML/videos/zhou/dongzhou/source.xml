@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<!--
+  History of the Zhou Dynasty (video) · Eastern Zhou 东周 — the dated entries of the period, as the compiler supplied them.
+  One <div n="N"> per entry (one year), in order; <head> is the date; each paragraph of the entry is a <p>.
+  Text is kept as it stands in the compiler's text. Conventions: <term n="ID">, <persName n="ID">, <placeName n="ID">.
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>History of the Zhou Dynasty · Eastern Zhou 东周</title>
+            <respStmt><resp>Compiled</resp><persName>无骨者伊瓦尔</persName></respStmt>
+         </titleStmt>
+         <publicationStmt><p/></publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <bibl xml:id="S"><title>无骨者伊瓦尔《周朝史》</title><note xml:lang="eng">The compiler's text for the video, by approximate date.</note></bibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+
+         <div n="1">
+            <head>公元前750年</head>
+            <p><persName n="265">晋文侯</persName>杀<persName n="259">携惠王</persName>于<placeName n="300">虢</placeName>。</p>
+            <p><persName n="264">秦文公</persName>伐戎，收周余民，地至<placeName n="205">岐</placeName>；秦国把岐以东献给<persName n="257">周平王</persName>。</p>
+            <p><persName n="268">郑武公</persName>“西城<placeName n="311">伊</placeName>、<placeName n="312">涧</placeName>，北就<placeName n="313">邬</placeName>、<placeName n="314">刘</placeName>，萦轭<placeName n="315">蒍</placeName>、<placeName n="316">邘</placeName>之国，<placeName n="37">鲁</placeName>、<placeName n="28">卫</placeName>、<placeName n="317">鄝</placeName>、<placeName n="318">蔡</placeName>来见”。</p>
+            <p><persName n="271">楚焚(蚡)冒</persName>胜于<placeName n="319">陉隰</placeName>，开拓<term n="300">濮</term>地。</p>
+            <p><persName n="270">蔡戴侯</persName>去世，<term n="14">太子</term><persName n="272">考父</persName>继位，即蔡宣侯。</p>
+            <p><term n="301">扬越</term>族群涌入<placeName n="320">湘江</placeName>中下游（参《<title>长沙春秋扬越来源探究</title>》）。</p>
+         </div>
+
+         <div n="2">
+            <head>公元前748年</head>
+            <p><persName n="261">宋武公</persName>去世，<term n="14">太子</term><persName n="273">力</persName>继位，即宋宣公。</p>
+         </div>
+
+      </body>
+   </text>
+</TEI>

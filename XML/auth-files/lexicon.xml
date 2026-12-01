@@ -1777,6 +1777,18 @@
                <sense n="1"><def>the non-Zhou peoples of the south in the transmitted texts.</def></sense><note/></entry>
          </superEntry>
 
+         <superEntry n="300">
+            <entry xml:lang="zho"><form><orth>濮</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Pu</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>the Pu peoples south of Chu, the Hundred Pu 百濮 of the Zuozhuan; Wei Zhao calls Pu a state of the southern Man.</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="301">
+            <entry xml:lang="zho"><form><orth>扬越</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Yangyue</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a branch of the Yue peoples of the south.</def></sense><note/></entry>
+         </superEntry>
+
       </body>
    </text>
 </TEI>

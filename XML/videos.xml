@@ -44,6 +44,14 @@
             <regnal n="15" en="1st to 20th year of King Hui of Xie">携惠王元年 — 二十年</regnal>
          </document>
       </section>
-      <years from="-770" to="-256" en="770–256 BC, by year"/>
+      <section id="dongzhou" label="东周" en="Eastern Zhou">
+         <!-- from 750 BC the entries are by year: one <bracket> per year, its regnal year(s) as <regnal n="N"> -->
+         <document dir="videos/zhou/dongzhou" label="History of the Zhou Dynasty">
+            <bracket en="750 BC">公元前750年</bracket>
+            <regnal n="1" en="21st year of King Ping of Zhou">周平王二十一年</regnal>
+            <bracket en="748 BC">公元前748年</bracket>
+            <regnal n="2" en="23rd year of King Ping of Zhou">周平王二十三年</regnal>
+         </document>
+      </section>
    </video>
 </videos>

@@ -2191,6 +2191,76 @@
                <note xml:lang="eng">the place where King Ping was set up, in the Xinian of the Tsinghua slips; taken by some as the Zhou capital and by others as a place of that name in Jin.</note>
             </place>
 
+            <place n="311">
+               <placeName><settlement type="river">Yi River 伊</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">Yi River 伊水, which joins Luo River east of Luoyang, at Yanshi, Henan.</note>
+            </place>
+
+            <place n="312">
+               <placeName><settlement type="river">Jian River 涧</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">Jian River 涧水, which joins Luo River at Luoyang, Henan.</note>
+            </place>
+
+            <place n="313">
+               <placeName><settlement type="settlement">Wu 邬</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement that Du Yu places at Wuju 邬聚, south-west of Goushi County in Henan; modern Yanshi, Luoyang, Henan.</note>
+            </place>
+
+            <place n="314">
+               <placeName><settlement type="settlement">Liu 刘</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement that Du Yu places at Liuting 刘亭, north-west of Goushi County in Henan; modern Yanshi, Luoyang, Henan.</note>
+            </place>
+
+            <place n="315">
+               <placeName><settlement type="state">Wei 蒍</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">named with Yu 邘 as a state in the Zheng Wen Gong Wen Taibo and as a settlement of Zheng in the Zuozhuan; Du Yu gives no site for it.</note>
+            </place>
+
+            <place n="316">
+               <placeName><settlement type="state">Yu 邘</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Ji surname, of the line of King Wu, in the Zuozhuan a settlement of Zheng; Du Yu places the walled town of Yu north-west of Yewang County in Henei, modern Qinyang, Jiaozuo, Henan.</note>
+            </place>
+
+            <place n="317">
+               <placeName><settlement type="state">Liao 鄝</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the Liao 蓼 of the transmitted texts. Du Yu places a state of Liao at Huyang, south-east of Jiyang County in Yiyang; modern Tanghe, Nanyang, Henan.</note>
+            </place>
+
+            <place n="318">
+               <placeName><settlement type="state">Cai 蔡</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the state of Cai, of the Ji surname, with its seat at Shangcai, Zhumadian, Henan.</note>
+            </place>
+
+            <place n="319">
+               <placeName><settlement type="place">Xingxi 陉隰</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place named in the Zuozhuan as subdued by Fenmao of Chu. Du Yu says only that it is a place-name; the Zhengyi doubts the placing of it at Xingting, south of Shaoling County in Yingchuan.</note>
+            </place>
+
+            <place n="320">
+               <placeName><settlement type="river">Xiangjiang 湘江</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the river of Hunan, flowing north past Changsha into Dongting Lake.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>

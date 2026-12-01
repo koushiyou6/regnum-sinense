@@ -343,7 +343,7 @@
                                     <h1><xsl:value-of select="$vid/@title"/></h1>
                                     <xsl:if test="$vid/@label"><p class="era-line"><span lang="zh"><xsl:value-of select="$vid/@label"/></span><xsl:if test="$vid/@url"><xsl:text> · </xsl:text><a href="{$vid/@url}">watch</a></xsl:if></p></xsl:if>
                                     <hr/>
-                                    <p>The sources behind the video, by period. Before 770 BC the dating is approximate, so the Shang and Western Zhou sources are given by period rather than by year; from 770 BC the record is read year by year, as in the <a href="{$root}index.html">chronology</a>.</p>
+                                    <p>The sources behind the video, by period. Before 770 BC the dating is approximate, so the Shang and Western Zhou sources are given by period rather than by year; from 750 BC the record is read year by year, as in the <a href="{$root}index.html">chronology</a>.</p>
                                     <div class="sources-grid one">
                                         <section>
                                             <h2>By period</h2>

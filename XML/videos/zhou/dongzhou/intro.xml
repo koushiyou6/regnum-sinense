@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<!--
+  History of the Zhou Dynasty (video) · Eastern Zhou 东周 — one-paragraph introductions. <div n="N"> matches source.xml.
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>History of the Zhou Dynasty · Eastern Zhou 东周</title>
+            <respStmt><resp>Edited</resp><persName>Kou Shiyou</persName></respStmt>
+         </titleStmt>
+         <publicationStmt><p/></publicationStmt>
+         <sourceDesc><listBibl><bibl xml:id="S"><title>无骨者伊瓦尔《周朝史》</title></bibl></listBibl></sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+
+         <div n="1">
+            <p>The year 750 BC, the twenty-first of King Ping of Zhou: the killing of King Hui of Xie by Marquis Wen of Jin; Duke Wen of Qin's advance to Qi; the reach of Duke Wu of Zheng in the words of the Zheng Wen Gong Wen Taibo; Fenmao of Chu and the Pu; the succession in Cai; and the Yangyue on Xiangjiang.</p>
+         </div>
+
+         <div n="2">
+            <p>The year 748 BC, the twenty-third of King Ping of Zhou: the death of Duke Wu of Song and the succession of Duke Xuan.</p>
+         </div>
+
+      </body>
+   </text>
+</TEI>

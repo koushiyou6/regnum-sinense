@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<!--
+  History of the Zhou Dynasty (video) · Eastern Zhou 东周 — English translation of the entries. <div n="N"> matches source.xml.
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>History of the Zhou Dynasty · Eastern Zhou 东周</title>
+            <respStmt><resp>Edited</resp><persName>Kou Shiyou</persName></respStmt>
+         </titleStmt>
+         <publicationStmt><p/></publicationStmt>
+         <sourceDesc><listBibl><bibl xml:id="S"><title>无骨者伊瓦尔《周朝史》</title></bibl></listBibl></sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+
+         <div n="1">
+            <head>750 BC</head>
+            <p><persName n="265">Marquis Wen of Jin</persName> <span corresp="killed_King_Hui_of_Xie_at_Guo">killed <persName n="259">King Hui of Xie</persName> at <placeName n="300">Guo</placeName></span>.</p>
+            <p><persName n="264">Duke Wen of Qin</persName> <span corresp="attacked_the_Rong">attacked the Rong</span> and gathered in the remaining people of Zhou, and his land reached as far as <placeName n="205">Qi</placeName>; the state of Qin presented the land east of Qi to <persName n="257">King Ping of Zhou</persName>.</p>
+            <p><persName n="268">Duke Wu of Zheng</persName> <span corresp="in_the_west_fortified">"in the west fortified</span> <placeName n="311">Yi River</placeName> and <placeName n="312">Jian River</placeName>, in the north reached <placeName n="313">Wu</placeName> and <placeName n="314">Liu</placeName>, bound and yoked the states of <placeName n="315">Wei</placeName> and <placeName n="316">Yu</placeName>, and <placeName n="37">Lu</placeName>, <placeName n="28">Wey</placeName>, <span corresp="Liao"><placeName n="317">Liao</placeName></span> and <placeName n="318">Cai</placeName> came to present themselves".</p>
+            <p><span corresp="Fenmao_of_Chu"><persName n="271">Fenmao of Chu</persName></span> <span corresp="won_a_victory_at_Xingxi">won a victory at <placeName n="319">Xingxi</placeName></span> and opened up the land of <term n="300">the Pu</term>.</p>
+            <p>When <persName n="270">Marquis Dai of Cai</persName> died, the <term n="14">Heir Apparent</term> <span corresp="Kaofu"><persName n="272">Kaofu</persName></span> succeeded; he is Marquis Xuan of Cai.</p>
+            <p><term n="301">The Yangyue</term> peoples poured into the middle and lower reaches of <placeName n="320">Xiangjiang</placeName> (see <title>An Inquiry into the Origins of the Yangyue of Changsha in the Spring and Autumn Period</title>).</p>
+         </div>
+
+         <div n="2">
+            <head>748 BC</head>
+            <p>When <persName n="261">Duke Wu of Song</persName> died, the <term n="14">Heir Apparent</term> <persName n="273">Li</persName> succeeded; he is Duke Xuan of Song.</p>
+         </div>
+
+      </body>
+   </text>
+</TEI>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<!--
+  History of the Zhou Dynasty (video) · Eastern Zhou 东周 — notes on the entries, keyed by @corresp. <div n="N"> matches source.xml.
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>History of the Zhou Dynasty · Eastern Zhou 东周</title>
+            <respStmt><resp>Edited</resp><persName>Kou Shiyou</persName></respStmt>
+         </titleStmt>
+         <publicationStmt><p/></publicationStmt>
+         <sourceDesc><listBibl><bibl xml:id="S"><title>无骨者伊瓦尔《周朝史》</title></bibl></listBibl></sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+
+         <div n="1">
+            <interp corresp="killed_King_Hui_of_Xie_at_Guo">晋文侯杀携惠王于虢: the Xinian of the Tsinghua slips has 立廿又一年，晋文侯仇乃杀惠王于虢; the Bamboo Annals also puts the killing of the King of Xie by Marquis Wen of Jin in the twenty-first year.</interp>
+            <interp corresp="attacked_the_Rong">秦文公伐戎…献之周: the Shiji, Basic Annals of Qin, under the sixteenth year of Duke Wen: 十六年，文公以兵伐戎，戎败走。于是文公遂收周余民有之，地至岐，岐以东献之周.</interp>
+            <interp corresp="in_the_west_fortified">西城伊、涧…来见: the words of Taibo on Duke Wu in the Zheng Wen Gong Wen Taibo of the Tsinghua slips.</interp>
+            <interp corresp="Liao">鄝: another form of 蓼, Liao.</interp>
+            <interp corresp="Fenmao_of_Chu">焚(蚡)冒: 蚡冒 is the form of the transmitted texts; the Chu ju of the Tsinghua slips writes 焚冒.</interp>
+            <interp corresp="won_a_victory_at_Xingxi">胜于陉隰，开拓濮地: the Zuozhuan, under Duke Wen's sixteenth year, has 先君蚡冒所以服陉隰也, and the Guoyu, Discourses of Zheng, 楚蚡冒于是乎始启濮.</interp>
+            <interp corresp="Kaofu">考父: the name in the Chunqiu, under Duke Yin's eighth year (蔡侯考父卒); the Shiji writes 措父, Cuofu.</interp>
+         </div>
+
+         <div n="2">
+         </div>
+
+      </body>
+   </text>
+</TEI>

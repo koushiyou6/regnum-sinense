@@ -1929,6 +1929,27 @@
                <listEvent><event><p>770–751 BC</p></event></listEvent>
             </person>
 
+            <person n="271">
+               <persName><name>Fenmao of Chu 楚蚡冒</name><roleName>Ruler of Chu</roleName><forename/><nameLink/><surname/><addName>焚冒; 蚡冒; 楚焚冒</addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>Ruler of Chu, son and successor of Xiao'ao 霄敖; the Shiji gives his name as 熊眴. The transmitted texts write 蚡冒, the Chu ju of the Tsinghua slips 焚冒.</p></note>
+               <listEvent><event><p>750 BC</p></event></listEvent>
+            </person>
+
+            <person n="272">
+               <persName><name>Marquis Xuan of Cai 蔡宣侯</name><roleName>Marquis of Cai</roleName><forename/><nameLink/><surname/><addName>考父; 措父; 宣侯</addName><genName/></persName>
+               <nationality>Cai</nationality>
+               <note xml:lang="eng"><p>Marquis of Cai, son and successor of Marquis Dai; personal name Kaofu 考父 in the Chunqiu, Cuofu 措父 in the Shiji.</p></note>
+               <listEvent><event><p>750 BC</p></event></listEvent>
+            </person>
+
+            <person n="273">
+               <persName><name>Duke Xuan of Song 宋宣公</name><roleName>Duke of Song</roleName><forename/><nameLink/><surname/><addName>力; 宣公</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>Duke of Song, son and successor of Duke Wu; personal name Li 力.</p></note>
+               <listEvent><event><p>748 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>
