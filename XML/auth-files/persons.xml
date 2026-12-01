@@ -2027,6 +2027,13 @@
                <listEvent><event><p>735 BC</p></event></listEvent>
             </person>
 
+            <person n="285">
+               <persName><name>Zhuangbo of Quwo 曲沃庄伯</name><roleName>Lord of Quwo</roleName><forename/><nameLink/><surname/><addName>鳝; 鱓; 庄伯</addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>Lord of Quwo, son and successor of Huanshu; personal name Shan 鳝, written 鱓 in the Shiji.</p></note>
+               <listEvent><event><p>733 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

@@ -77,6 +77,11 @@
             <p>When <persName n="267">Duke Zhuang of Wey</persName> died, the <term n="14">Heir Apparent</term> <persName n="284">Wan</persName> succeeded; he is Duke Huan of Wey.</p>
          </div>
 
+         <div n="11">
+            <head>733 BC</head>
+            <p>When <persName n="276">Huanshu of Quwo</persName> died, his son <span corresp="Shan"><persName n="285">Shan</persName></span> succeeded; he is Zhuangbo of Quwo.</p>
+         </div>
+
       </body>
    </text>
 </TEI>
