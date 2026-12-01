@@ -2034,6 +2034,20 @@
                <listEvent><event><p>733 BC</p></event></listEvent>
             </person>
 
+            <person n="286">
+               <persName><name>Duke Zhuang of Qi 齐庄公</name><roleName>Duke of Qi</roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>Duke of Qi, son and successor of Duke Cheng; personal name Gou 购, written 赎 in the Shiji's Table of the Twelve Lords.</p></note>
+               <listEvent><event><p>731 BC</p></event></listEvent>
+            </person>
+
+            <person n="287">
+               <persName><name>Duke Xi of Qi 齐僖公</name><roleName>Duke of Qi</roleName><forename/><nameLink/><surname/><addName>禄父; 禄甫; 僖公; 釐公</addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>Duke of Qi, son and successor of Duke Zhuang; personal name Lufu 禄父, also written 禄甫. The Shiji writes his title 釐公.</p></note>
+               <listEvent><event><p>731 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>
