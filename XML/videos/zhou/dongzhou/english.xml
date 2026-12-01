@@ -32,6 +32,12 @@
             <p>When <persName n="261">Duke Wu of Song</persName> died, the <term n="14">Heir Apparent</term> <persName n="273">Li</persName> succeeded; he is Duke Xuan of Song.</p>
          </div>
 
+         <div n="3">
+            <head>747 BC</head>
+            <p><persName n="271">Fenmao <span corresp="Xiong_Shuai">Xiong Shuai</span> of Chu</persName> died, and <persName n="274">Xiao'ao Xiong Lu</persName> succeeded.</p>
+            <p>Note: the <title>Shiji, Hereditary House of Chu</title> mistakenly <span corresp="reverses_the_order">reverses the order</span> of the reigns of Fenmao and Xiao'ao; it is corrected here in accordance with the <title>Chu Ju</title> of the Chu slips.</p>
+         </div>
+
       </body>
    </text>
 </TEI>

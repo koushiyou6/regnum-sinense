@@ -1930,9 +1930,9 @@
             </person>
 
             <person n="271">
-               <persName><name>Fenmao of Chu 楚蚡冒</name><roleName>Ruler of Chu</roleName><forename/><nameLink/><surname/><addName>焚冒; 蚡冒; 楚焚冒</addName><genName/></persName>
+               <persName><name>Fenmao of Chu 楚蚡冒</name><roleName>Ruler of Chu</roleName><forename/><nameLink/><surname/><addName>焚冒; 蚡冒; 楚焚冒; 酓帅; 熊率</addName><genName/></persName>
                <nationality>Chu</nationality>
-               <note xml:lang="eng"><p>Ruler of Chu, son and successor of Xiao'ao 霄敖; the Shiji gives his name as 熊眴. The transmitted texts write 蚡冒, the Chu ju of the Tsinghua slips 焚冒.</p></note>
+               <note xml:lang="eng"><p>Ruler of Chu. The transmitted texts write 蚡冒, the Chu Ju of the Tsinghua slips 焚冒; the Chu Ju gives his name as Xiong Shuai 酓帅 (熊率), the Shiji as 熊眴.</p></note>
                <listEvent><event><p>750 BC</p></event></listEvent>
             </person>
 
@@ -1948,6 +1948,13 @@
                <nationality>Song</nationality>
                <note xml:lang="eng"><p>Duke of Song, son and successor of Duke Wu; personal name Li 力.</p></note>
                <listEvent><event><p>748 BC</p></event></listEvent>
+            </person>
+
+            <person n="274">
+               <persName><name>Xiao'ao of Chu 楚宵敖</name><roleName>Ruler of Chu</roleName><forename/><nameLink/><surname/><addName>宵敖; 霄敖; 酓鹿; 熊鹿</addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>Ruler of Chu, the successor of Fenmao in the Chu Ju of the Tsinghua slips, which gives his name as Xiong Lu 酓鹿 (熊鹿); the Shiji writes 霄敖, gives his name as Xiong Kan 熊坎 and places him before Fenmao.</p></note>
+               <listEvent><event><p>747 BC</p></event></listEvent>
             </person>
 
 </listPerson>
