@@ -2069,6 +2069,13 @@
                <listEvent><event><p>726 BC</p></event></listEvent>
             </person>
 
+            <person n="291">
+               <persName><name>Marquis E of Jin 晋鄂侯</name><roleName>Marquis of Jin</roleName><forename/><nameLink/><surname/><addName>郄; 却; 鄂侯</addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>Marquis of Jin, younger brother of Marquis Xiao in the Zuozhuan and his son in the Shiji; personal name Xi 郄, written 却 in the Shiji's Table of the Twelve Lords. The Suoyin: E 鄂 is a settlement.</p></note>
+               <listEvent><event><p>724 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>
