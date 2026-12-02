@@ -2090,6 +2090,62 @@
                <listEvent><event><p>723 BC</p></event></listEvent>
             </person>
 
+            <person n="294">
+               <persName><name>Heir Apparent Yun of Lu 鲁太子允</name><roleName>Heir Apparent of Lu</roleName><forename/><nameLink/><surname/><addName>允; 轨; 太子允</addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>Heir Apparent of Duke Hui of Lu, still young at his father's death; personal name Yun 允 in the Shiji, written 轨, Gui, in the Shiben.</p></note>
+               <listEvent><event><p>722 BC</p></event></listEvent>
+            </person>
+
+            <person n="295">
+               <persName><name>Shengzi 声子</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>Second consort of Duke Hui of Lu and mother of Duke Yin. Du Yu: Sheng 声 is her posthumous name.</p></note>
+               <listEvent><event><p>722 BC</p></event></listEvent>
+            </person>
+
+            <person n="296">
+               <persName><name>Duke Yin of Lu 鲁隐公</name><roleName>Duke of Lu</roleName><forename/><nameLink/><surname/><addName>息姑; 息; 隐公</addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>Duke of Lu, son of Duke Hui by Shengzi, who acted as ruler for the Heir Apparent Yun; personal name Xigu 息姑 in the Shiben and the Table of the Twelve Lords, Xi 息 in the Shiji's Hereditary House of Lu.</p></note>
+               <listEvent><event><p>722 BC</p></event></listEvent>
+            </person>
+
+            <person n="297">
+               <persName><name>Ke, Viscount of Zhu 邾子克</name><roleName>Viscount of Zhu</roleName><forename/><nameLink/><surname/><addName>克; 仪父; 邾仪父</addName><genName/></persName>
+               <nationality>Zhu</nationality>
+               <note xml:lang="eng"><p>Ruler of Zhu; personal name Ke 克, courtesy name Yifu 仪父, the Zhu Yifu 邾仪父 of the Chunqiu.</p></note>
+               <listEvent><event><p>722 BC</p></event></listEvent>
+            </person>
+
+            <person n="298">
+               <persName><name>Earl of Bi 费伯</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Lu (Du Yu); 费 is read Bi.</p></note>
+               <listEvent><event><p>722 BC</p></event></listEvent>
+            </person>
+
+            <person n="299">
+               <persName><name>Prince Lü 公子吕</name><roleName></roleName><forename/><nameLink/><surname/><addName>吕; 子封</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Zheng (Du Yu), the Zifeng 子封 of the Zuozhuan.</p></note>
+               <listEvent><event><p>722 BC</p></event></listEvent>
+            </person>
+
+            <person n="300">
+               <persName><name>Gongsun Hua 公孙滑</name><roleName></roleName><forename/><nameLink/><surname/><addName>滑</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>Son of Duan, Taishu of Jingcheng (Du Yu).</p></note>
+               <listEvent><event><p>722 BC</p></event></listEvent>
+            </person>
+
+            <person n="301">
+               <persName><name>Prince Yu 公子豫</name><roleName></roleName><forename/><nameLink/><surname/><addName>豫</addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Lu (Du Yu).</p></note>
+               <listEvent><event><p>722 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

@@ -2380,6 +2380,34 @@
                <note xml:lang="eng">a state of the Ji surname, of the line of the Duke of Zhou. Du Yu: there is a Zuo Pavilion 胙亭 south-west of Yan County in Dong Commandery; the Tongzhi: Zuocheng 胙城 in Huazhou; modern Yanjin, Xinxiang, Henan.</note>
             </place>
 
+            <place n="339">
+               <placeName><settlement type="place">Mie 蔑</settlement></placeName>
+               <country/><region>Lu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Lu, also Gumie 姑蔑. Du Yu: there is a Gumiecheng 姑蔑城 south of Bian County in the state of Lu; east of modern Sishui, Jining, Shandong.</note>
+            </place>
+
+            <place n="340">
+               <placeName><settlement type="settlement">Lang 郎</settlement></placeName>
+               <country/><region>Lu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Lu. Du Yu: there is a Yulang Pavilion 郁郎亭 south-east of Fangyu County in Gaoping; modern Yutai, Jining, Shandong.</note>
+            </place>
+
+            <place n="341">
+               <placeName><settlement type="settlement">Linyan 廪延</settlement></placeName>
+               <country/><region>Zheng</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Zheng. Du Yu: there is a Yanjin 延津 north of Suanzao County in Chenliu; north of modern Yanjin, Xinxiang, Henan.</note>
+            </place>
+
+            <place n="342">
+               <placeName><settlement type="state">Yi 夷</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Yun 妘 surname (Shiben). Du Yu: in Zhuangwu County in Chengyang; west of modern Jimo, Qingdao, Shandong.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>
