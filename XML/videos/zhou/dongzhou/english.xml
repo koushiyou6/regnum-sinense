@@ -109,6 +109,14 @@
             <p>Note: the <title>Zuozhuan</title> calls Marquis E the younger brother of Marquis Xiao, and the <title>Shiji</title> calls him the son of Marquis Xiao; the <title>Zuozhuan</title> is followed here.</p>
          </div>
 
+         <div n="17">
+            <head>723 BC</head>
+            <p>By the last years of <persName n="292">Duke Hui of Lu</persName>, the state of <placeName n="43">Song</placeName> had already annexed the state of <placeName n="249">Gao</placeName>. <placeName n="37">Lu</placeName> attacked Song and <span corresp="defeated_the_Song_army_at_Huang">defeated the Song army at <placeName n="335">Huang</placeName></span>.</p>
+            <p>The state of <placeName n="297">Zhu</placeName> had already annexed the state of <placeName n="336">Mao</placeName>; <placeName n="337">Southern Yan</placeName> had already annexed the state of <placeName n="338">Zuo</placeName>.</p>
+            <p>Note: <span corresp="the_destruction_of_Zuo_by_Southern_Yan">the destruction of Zuo by Southern Yan</span> is found in the <title>Tongzhi, Shizu Lüe</title>. According to the <title>Zuozhuan, Third Year of Duke Xuan</title>, Southern Yan was a state of the Ji (姞) surname, descended from <span corresp="Bochou"><persName n="293">Bochou</persName></span>, and is not the same as <placeName n="14">Northern Yan (匽)</placeName>, which descended from the <persName n="181">Duke of Shao</persName>.</p>
+            <p>In the same year <span corresp="Duke_Hui_of_Lu_died">Duke Hui of Lu died</span>.</p>
+         </div>
+
       </body>
    </text>
 </TEI>

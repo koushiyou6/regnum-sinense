@@ -2076,6 +2076,20 @@
                <listEvent><event><p>724 BC</p></event></listEvent>
             </person>
 
+            <person n="292">
+               <persName><name>Duke Hui of Lu 鲁惠公</name><roleName>Duke of Lu</roleName><forename/><nameLink/><surname/><addName>弗湟; 弗皇; 弗生; 惠公</addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>Duke of Lu, son and successor of Duke Xiao; personal name Fuhuang 弗湟 in the Shiji's Hereditary House of Lu, written 弗皇 in the Shiben and 弗生 in the Table of the Twelve Lords.</p></note>
+               <listEvent><event><p>723 BC</p></event></listEvent>
+            </person>
+
+            <person n="293">
+               <persName><name>Bochou 伯鯈</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Southern Yan</nationality>
+               <note xml:lang="eng"><p>The ancestor of the house of Southern Yan, in Du Yu's commentary to the Zuozhuan, under Duke Xuan's third year.</p></note>
+               <listEvent><event><p>723 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

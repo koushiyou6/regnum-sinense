@@ -2352,6 +2352,34 @@
                <note xml:lang="eng">a settlement of the Rong between Yi River and Luo River, named in the Zuozhuan under Duke Xi's eleventh year; Du Yu: north of Yique there is a Quan Pavilion 泉亭; south-west of modern Luoyang, Henan.</note>
             </place>
 
+            <place n="335">
+               <placeName><settlement type="settlement">Huang 黄</settlement></placeName>
+               <country/><region>Song</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Song. Du Yu: there is a Huangcheng 黄城 east of Waihuang County in Chenliu; modern Minquan, Shangqiu, Henan.</note>
+            </place>
+
+            <place n="336">
+               <placeName><settlement type="state">Mao 茅</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Ji surname, of the line of the Duke of Zhou. Du Yu: there is a Mao Township 茅乡 west of Changyi County in Gaoping; modern Jinxiang, Jining, Shandong.</note>
+            </place>
+
+            <place n="337">
+               <placeName><settlement type="state">Southern Yan 南燕</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Ji 姞 surname. Du Yu: Yan County in Dong Commandery; modern Yanjin, Xinxiang, Henan.</note>
+            </place>
+
+            <place n="338">
+               <placeName><settlement type="state">Zuo 胙</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Ji surname, of the line of the Duke of Zhou. Du Yu: there is a Zuo Pavilion 胙亭 south-west of Yan County in Dong Commandery; the Tongzhi: Zuocheng 胙城 in Huazhou; modern Yanjin, Xinxiang, Henan.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>
