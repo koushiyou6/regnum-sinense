@@ -2167,6 +2167,41 @@
                <listEvent><event><p>721 BC</p></event></listEvent>
             </person>
 
+            <person n="305">
+               <persName><name>Heir Apparent Xiefu 太子洩父</name><roleName>Heir Apparent of Zhou</roleName><forename/><nameLink/><surname/><addName>洩父</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>Heir Apparent of King Ping of Zhou, who died before his father; father of King Huan.</p></note>
+               <listEvent><event><p>720 BC</p></event></listEvent>
+            </person>
+
+            <person n="306">
+               <persName><name>King Huan of Zhou 周桓王</name><roleName>King of Zhou</roleName><forename/><nameLink/><surname/><addName>林; 桓王</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>King of Zhou, grandson of King Ping and son of the Heir Apparent Xiefu; personal name Lin 林.</p></note>
+               <listEvent><event><p>720 BC</p></event></listEvent>
+            </person>
+
+            <person n="307">
+               <persName><name>Zhai Zu 祭足</name><roleName></roleName><forename/><nameLink/><surname/><addName>祭仲; 祭仲足</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Zheng, the Zhai Zhong 祭仲 of the Zuozhuan; 祭 is read Zhai.</p></note>
+               <listEvent><event><p>720 BC</p></event></listEvent>
+            </person>
+
+            <person n="308">
+               <persName><name>Duke Shang of Song 宋殇公</name><roleName>Duke of Song</roleName><forename/><nameLink/><surname/><addName>与夷; 殇公</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>Duke of Song, son of Duke Xuan and successor of his uncle Duke Mu; personal name Yuyi 与夷.</p></note>
+               <listEvent><event><p>720 BC</p></event></listEvent>
+            </person>
+
+            <person n="309">
+               <persName><name>Prince Feng of Song 宋公子冯</name><roleName>Prince of Song</roleName><forename/><nameLink/><surname/><addName>冯; 公子冯</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>Son of Duke Mu of Song; personal name Feng 冯.</p></note>
+               <listEvent><event><p>720 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

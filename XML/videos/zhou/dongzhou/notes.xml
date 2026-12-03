@@ -112,6 +112,12 @@
             <interp corresp="exchanged_hostages">交换人质: the Zuozhuan tells it under Duke Yin's third year, looking back from the death of King Ping and giving no year: 郑武公、庄公为平王卿士。王贰于虢，郑伯怨王，王曰：“无之。”故周、郑交质。王子狐为质于郑，郑公子忽为质于周. It does not name the Duke of Guo there; Jifu, Duke of Guo, is named under Duke Yin's eighth year (虢公忌父始作卿士于周). Du Yu: 卿士 is the minister of the King who holds the government.</interp>
          </div>
 
+         <div n="20">
+            <interp corresp="In_March">三月: the Chunqiu, under Duke Yin's third year, has 三月，庚戌，天王崩; the Zuozhuan has 三月，壬戌，平王崩，赴以庚戌，故书之, that the King died on Renxu and the announcement of his death gave Gengxu. The Shiji, Basic Annals of Zhou, has 五十一年，平王崩，太子洩父蚤死，立其子林，是为桓王. The months are those of the Chunqiu, by the calendar of Zhou.</interp>
+            <interp corresp="cut_and_took_the_wheat_of_Wen">割取温地之麦，又取成周之禾: the Zuozhuan has 王崩，周人将畀虢公政。四月，郑祭足帅师取温之麦。秋，又取成周之禾。周郑交恶. Du Yu: the wheat and the grain were not yet ripe, and 取 means that they were mown and trampled.</interp>
+            <interp corresp="passed_the_throne_to_Yuyi">传位于兄长宣公之子与夷: the Chunqiu has 八月庚辰，宋公和卒; the Zuozhuan has 使公子冯出居于郑。八月庚辰，宋穆公卒。殇公即位.</interp>
+         </div>
+
       </body>
    </text>
 </TEI>
