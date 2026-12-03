@@ -2146,6 +2146,27 @@
                <listEvent><event><p>722 BC</p></event></listEvent>
             </person>
 
+            <person n="302">
+               <persName><name>Jifu, Duke of Guo 虢公忌父</name><roleName>Duke of Guo</roleName><forename/><nameLink/><surname/><addName>忌父; 虢公</addName><genName/></persName>
+               <nationality>Guo</nationality>
+               <note xml:lang="eng"><p>Duke of Guo 虢, of Western Guo, who also served at the royal court (Du Yu); named in the Zuozhuan under Duke Yin's eighth year.</p></note>
+               <listEvent><event><p>721 BC</p></event></listEvent>
+            </person>
+
+            <person n="303">
+               <persName><name>Prince Hu of Zhou 王子狐</name><roleName>Prince of Zhou</roleName><forename/><nameLink/><surname/><addName>狐</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>A son of King Ping of Zhou (Du Yu); personal name Hu 狐.</p></note>
+               <listEvent><event><p>721 BC</p></event></listEvent>
+            </person>
+
+            <person n="304">
+               <persName><name>Prince Hu of Zheng 郑公子忽</name><roleName>Prince of Zheng</roleName><forename/><nameLink/><surname/><addName>忽; 公子忽</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>A son of Duke Zhuang of Zheng; personal name Hu 忽.</p></note>
+               <listEvent><event><p>721 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

@@ -2408,6 +2408,27 @@
                <note xml:lang="eng">a state of the Yun 妘 surname (Shiben). Du Yu: in Zhuangwu County in Chengyang; west of modern Jimo, Qingdao, Shandong.</note>
             </place>
 
+            <place n="343">
+               <placeName><settlement type="state">Ju 莒</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of eastern Shandong. Du Yu: Ju County in Chengyang; modern Juxian, Rizhao, Shandong.</note>
+            </place>
+
+            <place n="344">
+               <placeName><settlement type="state">Xiang 向</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state (Du Yu), of the Jiang surname. Du Yu: there is a Xiangcheng 向城 south-east of Longkang County in Qiao, modern Huaiyuan, Bengbu, Anhui; later geographers place it instead seventy li south of Ju County, south of modern Juxian, Shandong.</note>
+            </place>
+
+            <place n="345">
+               <placeName><settlement type="state">Ji 极</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small dependent state (Du Yu), near Lu. Later geographers: there is a Ji Pavilion 极亭 west of Yutai County; modern Yutai, Jining, Shandong.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>
