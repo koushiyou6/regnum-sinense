@@ -2429,6 +2429,13 @@
                <note xml:lang="eng">a small dependent state (Du Yu), near Lu. Later geographers: there is a Ji Pavilion 极亭 west of Yutai County; modern Yutai, Jining, Shandong.</note>
             </place>
 
+            <place n="346">
+               <placeName><settlement type="settlement">Moulou 牟娄</settlement></placeName>
+               <country/><region>Qi 杞</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Qi 杞. Du Yu: there is a Lou Township 娄乡 north-east of Zhu County in Chengyang; modern Zhucheng, Weifang, Shandong.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>

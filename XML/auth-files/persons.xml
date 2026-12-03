@@ -2202,6 +2202,27 @@
                <listEvent><event><p>720 BC</p></event></listEvent>
             </person>
 
+            <person n="310">
+               <persName><name>Prince Zhouxu of Wey 卫公子州吁</name><roleName>Prince of Wey</roleName><forename/><nameLink/><surname/><addName>州吁</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>Younger brother of Duke Huan of Wey; personal name Zhouxu 州吁.</p></note>
+               <listEvent><event><p>719 BC</p></event></listEvent>
+            </person>
+
+            <person n="311">
+               <persName><name>Prince Hui of Lu 鲁公子翚</name><roleName>Prince of Lu</roleName><forename/><nameLink/><surname/><addName>翚; 羽父</addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Lu (Du Yu), the Yufu 羽父 of the Zuozhuan.</p></note>
+               <listEvent><event><p>719 BC</p></event></listEvent>
+            </person>
+
+            <person n="312">
+               <persName><name>Duke Xuan of Wey 卫宣公</name><roleName>Duke of Wey</roleName><forename/><nameLink/><surname/><addName>晋; 公子晋; 宣公</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>Duke of Wey, younger brother of Duke Huan; personal name Jin 晋.</p></note>
+               <listEvent><event><p>719 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

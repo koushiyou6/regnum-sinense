@@ -144,6 +144,17 @@
             <p>In August, when <persName n="288">Duke Mu of Song</persName> died, he <span corresp="passed_the_throne_to_Yuyi">passed the throne to <persName n="308">Yuyi</persName></span>, the son of his elder brother <persName n="273">Duke Xuan</persName>; he is Duke Shang of Song. <persName n="309">Feng</persName>, the son of Duke Mu, left to live in the state of <placeName n="301">Zheng</placeName>.</p>
          </div>
 
+         <div n="21">
+            <head>719 BC</head>
+            <p><span corresp="In_February">In February</span> <placeName n="343">Ju</placeName> attacked <placeName n="246">Qi</placeName> and took <placeName n="346">Moulou</placeName>.</p>
+            <p><term n="15">Prince</term> <persName n="310">Zhouxu</persName> of <placeName n="28">Wey</placeName> (the younger brother of <persName n="284">Duke Huan of Wey</persName>) <span corresp="murdered_Duke_Huan_of_Wey">murdered Duke Huan of Wey</span> and set himself up as ruler.</p>
+            <p>In summer <placeName n="43">Song</placeName>, <placeName n="245">Chen</placeName>, <placeName n="318">Cai</placeName> and Wey attacked <placeName n="301">Zheng</placeName>, <span corresp="besieged_its_east_gate">besieged its east gate</span> and returned after five days.</p>
+            <p>In autumn Song, Chen, Cai, Wey and <span corresp="Prince_Hui_of_Lu">Prince <persName n="311">Hui</persName> of <placeName n="37">Lu</placeName></span> attacked Zheng a second time, cut and took its grain and returned.</p>
+            <p>The men of Chen <span corresp="seized_Zhouxu_at_a_meeting">seized Zhouxu at a meeting</span>.</p>
+            <p>In September the men of Wey killed Zhouxu; the state of <placeName n="250">Cheng</placeName>, seeing the state of Wey without a ruler, <span corresp="sent_troops_to_raid_Wey">sent troops to raid Wey</span>.</p>
+            <p>In December the men of Wey <span corresp="set_up_Prince_Jin">set up Prince <persName n="312">Jin</persName></span> (the younger brother of Duke Huan of Wey) instead; he is Duke Xuan of Wey.</p>
+         </div>
+
       </body>
    </text>
 </TEI>
