@@ -2223,6 +2223,13 @@
                <listEvent><event><p>719 BC</p></event></listEvent>
             </person>
 
+            <person n="313">
+               <persName><name>Marquis Ai of Jin 晋哀侯</name><roleName>Marquis of Jin</roleName><forename/><nameLink/><surname/><addName>光; 哀侯</addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>Marquis of Jin, son of Marquis E; personal name Guang 光.</p></note>
+               <listEvent><event><p>718 BC</p></event></listEvent>
+            </person>
+
 </listPerson>
       </body>
    </text>

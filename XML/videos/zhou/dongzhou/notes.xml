@@ -128,6 +128,16 @@
             <interp corresp="set_up_Prince_Jin">改立公子晋: the Chunqiu has 冬十有二月，卫人立晋; the Zuozhuan has 卫人逆公子晋于邢。冬十二月，宣公即位.</interp>
          </div>
 
+         <div n="22">
+            <interp corresp="attacked_Yicheng">攻伐翼城: the Zuozhuan, under Duke Yin's fifth year, has 曲沃庄伯以郑人、邢人伐翼，王使尹氏、武氏助之。翼侯奔随. Du Yu: Yinshi and Wushi are both Grand Masters of hereditary houses of Zhou. The months of this year are those of the Chunqiu and the Zuozhuan, by the calendar of Zhou.</interp>
+            <interp corresp="raid_Mu">入侵卫国牧地: the Zuozhuan has 四月，郑人侵卫牧，以报东门之役. Du Yu: Mu is a settlement of Wey.</interp>
+            <interp corresp="defeated_the_army_of_Southern_Yan">击败南燕军: the Zuozhuan has 卫人以燕师伐郑 and 六月，郑二公子以制人败燕师于北制. Du Yu: Yan is Southern Yan.</interp>
+            <interp corresp="set_up_Guang">拥立晋鄂侯之子光: the Zuozhuan has 曲沃叛王。秋，王命虢公伐曲沃，而立哀侯于翼, without the Duke of Guo's name. The Shiji, Hereditary House of Jin, has Marquis E die in this year (鄂侯六年卒) and 晋人共立鄂侯子光，是为哀侯; in the Zuozhuan Marquis E is still at Sui in the following year (逆晋侯于随，纳诸鄂).</interp>
+            <interp corresp="entered_the_state_of_Cheng">攻入郕国: the Chunqiu has 秋，卫师入郕; the Zuozhuan has 卫之乱也，郕人侵卫，故卫师入郕.</interp>
+            <interp corresp="the_outer_Fortress">攻入宋都外城: the Chunqiu, after an entry of 九月, has 邾人、郑人伐宋; the Zuozhuan has 宋人取邾田 and 郑人以王师会之。伐宋，入其郛，以报东门之役. 郛 is the outer wall of a city.</interp>
+            <interp corresp="did_not_take_it">围攻郑国长葛，不克: the Chunqiu, after an entry of 冬十有二月辛巳, has 宋人伐郑，围长葛; the Zuozhuan adds 以报入郛之役也. Under the following year the Chunqiu has 冬，宋人取长葛.</interp>
+         </div>
+
       </body>
    </text>
 </TEI>

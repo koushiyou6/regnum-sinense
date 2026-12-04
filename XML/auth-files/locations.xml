@@ -2436,6 +2436,41 @@
                <note xml:lang="eng">a settlement of Qi 杞. Du Yu: there is a Lou Township 娄乡 north-east of Zhu County in Chengyang; modern Zhucheng, Weifang, Shandong.</note>
             </place>
 
+            <place n="347">
+               <placeName><settlement type="state">Xing 邢</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Ji surname, of the line of the Duke of Zhou. Du Yu: Xiangguo County in Guangping; modern Xingtai, Hebei.</note>
+            </place>
+
+            <place n="348">
+               <placeName><settlement type="settlement">Sui 随</settlement></placeName>
+               <country/><region>Jin</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Jin (Du Yu). Later geographers: the old Suicheng 随城 east of Jiexiu County; modern Jiexiu, Jinzhong, Shanxi.</note>
+            </place>
+
+            <place n="349">
+               <placeName><settlement type="settlement">Mu 牧</settlement></placeName>
+               <country/><region>Wey</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Wey (Du Yu), who does not place it.</note>
+            </place>
+
+            <place n="350">
+               <placeName><settlement type="settlement">Beizhi 北制</settlement></placeName>
+               <country/><region>Zheng</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Zheng. Du Yu: Chenggao County in Henan, also called Hulao 虎牢; north-west of modern Xingyang, Zhengzhou, Henan.</note>
+            </place>
+
+            <place n="351">
+               <placeName><settlement type="settlement">Changge 长葛</settlement></placeName>
+               <country/><region>Zheng</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Zheng. Du Yu: there is a Changgecheng 长葛城 north of Changshe County in Yingchuan; modern Changge, Xuchang, Henan.</note>
+            </place>
+
 </listPlace>
       </body>
    </text>
