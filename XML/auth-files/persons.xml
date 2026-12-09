@@ -1090,7 +1090,7 @@
             </person>
 
             <person n="150">
-               <persName><name>Duke Huan of Qi 齐桓公</name><roleName>Duke of Qi</roleName><forename/><nameLink/><surname/><addName>桓公; 小白</addName><genName/></persName>
+               <persName><name>Duke Huan of Qi 齐桓公</name><roleName>Duke of Qi</roleName><forename/><nameLink/><surname/><addName>桓公; 小白; 公子小白</addName><genName/></persName>
                <nationality>Qi</nationality>
                <note xml:lang="eng"><p>Xiaobai 小白, Duke of Qi, reigned 685–643 BC, first of the Five Hegemons.</p></note>
                <listEvent><event><p>247 BC</p></event></listEvent>
@@ -1111,9 +1111,10 @@
             </person>
 
             <person n="153">
-               <persName><name>Duke Zhuang of Lu 鲁庄公</name><roleName>Duke of Lu</roleName><forename/><nameLink/><surname/><addName>鲁君</addName><genName/></persName>
+               <persName><name>Duke Zhuang of Lu 鲁庄公</name><roleName>Duke of Lu</roleName><forename/><nameLink/><surname/><addName>鲁君; 同; 太子同; 庄公</addName><genName/></persName>
                <nationality>Lu</nationality>
-               <note xml:lang="eng"><p>Duke of Lu, reigned 693–662 BC; the lord of Lu of Cao Mo's story.</p></note>
+               <note xml:lang="eng"><p>Duke of Lu, son and successor of Duke Huan, reigned 693–662 BC; personal name Tong 同.</p></note>
+               <note xml:lang="eng" from="-247" seq="1"><p>Duke of Lu, reigned 693–662 BC; the lord of Lu of Cao Mo's story.</p></note>
                <listEvent><event><p>247 BC</p></event></listEvent>
             </person>
 
@@ -1804,9 +1805,9 @@
             </person>
 
             <person n="253">
-               <persName><name>Duke Xian of Jin 晋献公</name><roleName>Duke of Jin</roleName><forename/><nameLink/><surname/><addName>献公</addName><genName/></persName>
+               <persName><name>Duke Xian of Jin 晋献公</name><roleName>Duke of Jin</roleName><forename/><nameLink/><surname/><addName>献公; 佹诸; 诡诸; 太子佹诸</addName><genName/></persName>
                <nationality>Jin</nationality>
-               <note xml:lang="eng"><p>Duke of Jin, to whom Shi Su spoke of the fall of King You.</p></note>
+               <note xml:lang="eng"><p>Duke of Jin, son and successor of Duke Wu; personal name Guizhu, written 佹诸 and 诡诸; the duke to whom Shi Su spoke of the fall of King You.</p></note>
                <listEvent><event><p>c. 780–770 BC</p></event></listEvent>
             </person>
 
@@ -2161,9 +2162,9 @@
             </person>
 
             <person n="304">
-               <persName><name>Prince Hu of Zheng 郑公子忽</name><roleName>Prince of Zheng</roleName><forename/><nameLink/><surname/><addName>忽; 公子忽; 太子忽</addName><genName/></persName>
+               <persName><name>Duke Zhao of Zheng 郑昭公</name><roleName>Duke of Zheng</roleName><forename/><nameLink/><surname/><addName>忽; 公子忽; 太子忽; 昭公</addName><genName/></persName>
                <nationality>Zheng</nationality>
-               <note xml:lang="eng"><p>A son of Duke Zhuang of Zheng, and his Heir Apparent; personal name Hu 忽.</p></note>
+               <note xml:lang="eng"><p>Duke of Zheng, son and successor of Duke Zhuang; personal name Hu 忽. His mother was Deng Man 邓曼.</p></note>
                <listEvent><event><p>721 BC</p></event></listEvent>
             </person>
 
@@ -2238,9 +2239,9 @@
             </person>
 
             <person n="315">
-               <persName><name>Duke Wu of Quwo 曲沃武公</name><roleName>Lord of Quwo</roleName><forename/><nameLink/><surname/><addName>称; 武公; 曲沃伯</addName><genName/></persName>
+               <persName><name>Duke Wu of Jin 晋武公</name><roleName>Ruler of Jin</roleName><forename/><nameLink/><surname/><addName>称; 武公; 曲沃伯; 曲沃武公</addName><genName/></persName>
                <nationality>Jin</nationality>
-               <note xml:lang="eng"><p>Lord of Quwo, son and successor of Zhuangbo; personal name Cheng 称.</p></note>
+               <note xml:lang="eng"><p>Ruler of Jin, son and successor of Zhuangbo of Quwo; personal name Cheng 称. As Lord of Quwo he is the Duke Wu of Quwo 曲沃武公 and the Earl of Quwo 曲沃伯 of the texts; the King made him Marquis of Jin.</p></note>
                <listEvent><event><p>716 BC</p></event></listEvent>
             </person>
 
@@ -2459,6 +2460,433 @@
                <nationality>Zhou</nationality>
                <note xml:lang="eng"><p>A Grand Master of Zhou, under Guo Zhong (Du Yu).</p></note>
                <listEvent><event><p>702 BC</p></event></listEvent>
+            </person>
+
+            <person n="347">
+               <persName><name>Qu Xia 屈瑕</name><roleName>Mo'ao of Chu</roleName><forename/><nameLink/><surname/><addName>莫敖</addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>The Mo'ao of Chu (Du Yu).</p></note>
+               <listEvent><event><p>701 BC</p></event></listEvent>
+            </person>
+
+            <person n="348">
+               <persName><name>Duke Li of Zheng 郑厉公</name><roleName>Duke of Zheng</roleName><forename/><nameLink/><surname/><addName>突; 公子突; 厉公</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>Duke of Zheng, son of Duke Zhuang and younger half-brother of Duke Zhao; personal name Tu 突. His mother was Yong Ji 雍姞, of the Yong clan of Song.</p></note>
+               <listEvent><event><p>701 BC</p></event></listEvent>
+            </person>
+
+            <person n="349">
+               <persName><name>Heir Apparent Ji of Wey 卫太子伋</name><roleName>Heir Apparent of Wey</roleName><forename/><nameLink/><surname/><addName>伋; 急子; 太子伋</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>Heir Apparent of Duke Xuan of Wey; his name is written 伋 in the Shiji and 急子, Jizi, in the Zuozhuan.</p></note>
+               <listEvent><event><p>701 BC</p></event></listEvent>
+            </person>
+
+            <person n="350">
+               <persName><name>Prince Shou of Wey 卫公子寿</name><roleName>Prince of Wey</roleName><forename/><nameLink/><surname/><addName>寿; 寿子; 公子寿</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>A son of Duke Xuan of Wey and elder brother of Shuo.</p></note>
+               <listEvent><event><p>701 BC</p></event></listEvent>
+            </person>
+
+            <person n="351">
+               <persName><name>Duke Hui of Wey 卫惠公</name><roleName>Duke of Wey</roleName><forename/><nameLink/><surname/><addName>朔; 公子朔; 太子朔; 惠公</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>Duke of Wey, son and successor of Duke Xuan; personal name Shuo 朔.</p></note>
+               <listEvent><event><p>701 BC</p></event></listEvent>
+            </person>
+
+            <person n="352">
+               <persName><name>Duke Zhuang of Chen 陈庄公</name><roleName>Duke of Chen</roleName><forename/><nameLink/><surname/><addName>林; 公子林; 庄公</addName><genName/></persName>
+               <nationality>Chen</nationality>
+               <note xml:lang="eng"><p>Duke of Chen, younger brother and successor of Duke Li; personal name Lin 林.</p></note>
+               <listEvent><event><p>700 BC</p></event></listEvent>
+            </person>
+
+            <person n="353">
+               <persName><name>Duke Wu of Qin 秦武公</name><roleName>Duke of Qin</roleName><forename/><nameLink/><surname/><addName>武公</addName><genName/></persName>
+               <nationality>Qin</nationality>
+               <note xml:lang="eng"><p>Duke of Qin, eldest son of Duke Xian and his Heir Apparent, set aside for Chuzi at his father's death.</p></note>
+               <listEvent><event><p>698 BC</p></event></listEvent>
+            </person>
+
+            <person n="354">
+               <persName><name>Duke Xiang of Qi 齐襄公</name><roleName>Duke of Qi</roleName><forename/><nameLink/><surname/><addName>诸儿; 太子诸儿; 襄公</addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>Duke of Qi, son and successor of Duke Xi; personal name Zhu'er 诸儿.</p></note>
+               <listEvent><event><p>698 BC</p></event></listEvent>
+            </person>
+
+            <person n="355">
+               <persName><name>Marquis Huan of Yan 燕桓侯</name><roleName>Marquis of Yan</roleName><forename/><nameLink/><surname/><addName>桓侯</addName><genName/></persName>
+               <nationality>Yan</nationality>
+               <note xml:lang="eng"><p>Marquis of Yan, son and successor of Marquis Xuan; the Shiji gives him seven years.</p></note>
+               <listEvent><event><p>697 BC</p></event></listEvent>
+            </person>
+
+            <person n="356">
+               <persName><name>King Zhuang of Zhou 周庄王</name><roleName>King of Zhou</roleName><forename/><nameLink/><surname/><addName>佗; 太子佗; 庄王</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>King of Zhou, son and successor of King Huan; personal name Tuo 佗.</p></note>
+               <listEvent><event><p>697 BC</p></event></listEvent>
+            </person>
+
+            <person n="357">
+               <persName><name>Tan Bo 檀伯</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>The Grand Master of Zheng who held Li (Du Yu).</p></note>
+               <listEvent><event><p>697 BC</p></event></listEvent>
+            </person>
+
+            <person n="358">
+               <persName><name>Xie, the Left Prince 左公子泄</name><roleName></roleName><forename/><nameLink/><surname/><addName>泄; 左公子</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>A prince of Wey, called the Left Prince as the son of the secondary consort of the left (Du Yu); Prince Shou had been in his charge.</p></note>
+               <listEvent><event><p>696 BC</p></event></listEvent>
+            </person>
+
+            <person n="359">
+               <persName><name>Zhi, the Right Prince 右公子职</name><roleName></roleName><forename/><nameLink/><surname/><addName>职; 右公子</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>A prince of Wey, called the Right Prince as the son of the secondary consort of the right (Du Yu); the Heir Apparent Ji had been in his charge.</p></note>
+               <listEvent><event><p>696 BC</p></event></listEvent>
+            </person>
+
+            <person n="360">
+               <persName><name>Qianmou of Wey 卫黔牟</name><roleName>Ruler of Wey</roleName><forename/><nameLink/><surname/><addName>黔牟; 公子黔牟; 卫侯黔牟; 卫君黔牟</addName><genName/></persName>
+               <nationality>Wey</nationality>
+               <note xml:lang="eng"><p>A prince of Wey (Du Yu), the younger brother of the Heir Apparent Ji in the Shiji, set up as ruler of Wey in place of Duke Hui.</p></note>
+               <listEvent><event><p>696 BC</p></event></listEvent>
+            </person>
+
+            <person n="361">
+               <persName><name>Marquis Ai of Cai 蔡哀侯</name><roleName>Marquis of Cai</roleName><forename/><nameLink/><surname/><addName>献舞; 公子献舞; 蔡季; 哀侯</addName><genName/></persName>
+               <nationality>Cai</nationality>
+               <note xml:lang="eng"><p>Marquis of Cai, younger brother and successor of Marquis Huan; personal name Xianwu 献舞, the Cai Ji 蔡季 of the Chunqiu (Du Yu).</p></note>
+               <listEvent><event><p>695 BC</p></event></listEvent>
+            </person>
+
+            <person n="362">
+               <persName><name>Gao Qumi 高渠弥</name><roleName></roleName><forename/><nameLink/><surname/><addName>高渠眯; 高之渠弥; 高伯</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>A minister of Zheng; written 高渠眯 in the Shiji's Basic Annals of Qin and 高之渠弥 in the Xinian of the Tsinghua slips.</p></note>
+               <listEvent><event><p>695 BC</p></event></listEvent>
+            </person>
+
+            <person n="363">
+               <persName><name>Prince Wei of Zheng 郑公子亹</name><roleName>Ruler of Zheng</roleName><forename/><nameLink/><surname/><addName>亹; 子亹; 公子亹; 子眉寿</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>A son of Duke Zhuang of Zheng and younger brother of Duke Zhao (Du Yu), set up as ruler of Zheng; he has no posthumous title. Lu Deming gives 亹 the pronunciation of 尾, wei; the Xinian of the Tsinghua slips writes his name 子眉寿.</p></note>
+               <listEvent><event><p>695 BC</p></event></listEvent>
+            </person>
+
+            <person n="364">
+               <persName><name>Prince Pengsheng of Qi 齐公子彭生</name><roleName>Prince of Qi</roleName><forename/><nameLink/><surname/><addName>彭生; 公子彭生</addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>A prince of Qi, a man of great strength (Du Yu).</p></note>
+               <listEvent><event><p>694 BC</p></event></listEvent>
+            </person>
+
+            <person n="365">
+               <persName><name>Ziying of Zheng 郑子婴</name><roleName>Ruler of Zheng</roleName><forename/><nameLink/><surname/><addName>婴; 公子婴; 子仪; 郑子</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>A son of Duke Zhuang of Zheng and younger brother of Duke Zhao, set up as ruler of Zheng; he has no posthumous title. The Zuozhuan calls him Zheng Zi 郑子 and Ziyi 子仪, the Shiji Prince Ying 公子婴.</p></note>
+               <listEvent><event><p>694 BC</p></event></listEvent>
+            </person>
+
+            <person n="366">
+               <persName><name>Duke Xuan of Chen 陈宣公</name><roleName>Duke of Chen</roleName><forename/><nameLink/><surname/><addName>杵臼; 宣公</addName><genName/></persName>
+               <nationality>Chen</nationality>
+               <note xml:lang="eng"><p>Duke of Chen, younger brother and successor of Duke Zhuang; personal name Chujiu 杵臼.</p></note>
+               <listEvent><event><p>693 BC</p></event></listEvent>
+            </person>
+
+            <person n="367">
+               <persName><name>Prince Qingfu of Lu 鲁公子庆父</name><roleName>Prince of Lu</roleName><forename/><nameLink/><surname/><addName>庆父; 公子庆父; 仲庆父</addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>A prince of Lu, elder half-brother of Duke Zhuang (Du Yu).</p></note>
+               <listEvent><event><p>692 BC</p></event></listEvent>
+            </person>
+
+            <person n="368">
+               <persName><name>Duke Min of Song 宋闵公</name><roleName>Duke of Song</roleName><forename/><nameLink/><surname/><addName>捷; 太子捷; 闵公; 湣公</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>Duke of Song, son and successor of Duke Zhuang; personal name Jie 捷. The Shiji writes his title 湣公.</p></note>
+               <listEvent><event><p>692 BC</p></event></listEvent>
+            </person>
+
+            <person n="369">
+               <persName><name>Ji Ji 纪季</name><roleName></roleName><forename/><nameLink/><surname/><addName>季</addName><genName/></persName>
+               <nationality>Ji 纪</nationality>
+               <note xml:lang="eng"><p>Younger brother of the Marquis of Ji 纪 (Du Yu).</p></note>
+               <listEvent><event><p>691 BC</p></event></listEvent>
+            </person>
+
+            <person n="370">
+               <persName><name>Dou Qi 斗祁</name><roleName>Chief Minister of Chu</roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>Chief Minister of Chu at the death of King Wu.</p></note>
+               <listEvent><event><p>690 BC</p></event></listEvent>
+            </person>
+
+            <person n="371">
+               <persName><name>Qu Chong 屈重</name><roleName>Mo'ao of Chu</roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>Mo'ao of Chu at the death of King Wu.</p></note>
+               <listEvent><event><p>690 BC</p></event></listEvent>
+            </person>
+
+            <person n="372">
+               <persName><name>King Wen of Chu 楚文王</name><roleName>King of Chu</roleName><forename/><nameLink/><surname/><addName>赀; 熊赀; 太子赀; 文王</addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>King of Chu, son and successor of King Wu; personal name Zi 赀, Xiong Zi 熊赀 in the Shiji.</p></note>
+               <listEvent><event><p>690 BC</p></event></listEvent>
+            </person>
+
+            <person n="373">
+               <persName><name>Peng Zhongshuang 彭仲爽</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Shen</nationality>
+               <note xml:lang="eng"><p>In the Zuozhuan a captive from Shen whom King Wen of Chu made Chief Minister.</p></note>
+               <listEvent><event><p>690 BC</p></event></listEvent>
+            </person>
+
+            <person n="374">
+               <persName><name>Lian Cheng 连称</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Qi (Du Yu).</p></note>
+               <listEvent><event><p>686 BC</p></event></listEvent>
+            </person>
+
+            <person n="375">
+               <persName><name>Guan Zhifu 管至父</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Qi (Du Yu).</p></note>
+               <listEvent><event><p>686 BC</p></event></listEvent>
+            </person>
+
+            <person n="376">
+               <persName><name>Gongsun Wuzhi 公孙无知</name><roleName></roleName><forename/><nameLink/><surname/><addName>无知; 齐无知</addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>Son of Yi Zhongnian 夷仲年, the younger full brother of Duke Xi of Qi, and so a cousin of Duke Xiang.</p></note>
+               <listEvent><event><p>686 BC</p></event></listEvent>
+            </person>
+
+            <person n="377">
+               <persName><name>Yong Lin 雍廪</name><roleName></roleName><forename/><nameLink/><surname/><addName>雍林</addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Qi (Du Yu); in the Shiji the name, written 雍林, is that of a place.</p></note>
+               <listEvent><event><p>685 BC</p></event></listEvent>
+            </person>
+
+            <person n="378">
+               <persName><name>Prince Jiu of Qi 齐公子纠</name><roleName>Prince of Qi</roleName><forename/><nameLink/><surname/><addName>纠; 子纠; 公子纠</addName><genName/></persName>
+               <nationality>Qi</nationality>
+               <note xml:lang="eng"><p>A son of Duke Xi of Qi and elder half-brother of Xiaobai (Du Yu).</p></note>
+               <listEvent><event><p>685 BC</p></event></listEvent>
+            </person>
+
+            <person n="379">
+               <persName><name>Xi Gui 息妫</name><roleName></roleName><forename/><nameLink/><surname/><addName>文夫人</addName><genName/></persName>
+               <nationality>Chen</nationality>
+               <note xml:lang="eng"><p>A daughter of the house of Chen, wife of the Marquis of Xi and afterwards of King Wen of Chu; mother of Du'ao and King Cheng.</p></note>
+               <listEvent><event><p>683 BC</p></event></listEvent>
+            </person>
+
+            <person n="380">
+               <persName><name>Du'ao of Chu 楚堵敖</name><roleName>Ruler of Chu</roleName><forename/><nameLink/><surname/><addName>囏; 艰; 熊艰; 堵敖; 庄敖</addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>Ruler of Chu, son and successor of King Wen; personal name Jian, written 囏 and 艰, Xiong Jian 熊艰 in the Shiji, which calls him Zhuang'ao 庄敖. Du Yu, as Lu Deming quotes him: the men of Chu call a ruler who did not come to full rulership an ao 敖.</p></note>
+               <listEvent><event><p>683 BC</p></event></listEvent>
+            </person>
+
+            <person n="381">
+               <persName><name>King Cheng of Chu 楚成王</name><roleName>King of Chu</roleName><forename/><nameLink/><surname/><addName>頵; 恽; 熊恽; 成王</addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>King of Chu, son of King Wen and younger brother of Du'ao; personal name written 頵, Jun, in the Chunqiu and 恽, Yun, in the Shiji.</p></note>
+               <listEvent><event><p>683 BC</p></event></listEvent>
+            </person>
+
+            <person n="382">
+               <persName><name>Nangong Changwan 南宫长万</name><roleName></roleName><forename/><nameLink/><surname/><addName>宋万; 南宫万; 长万</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Song (Du Yu), the Song Wan 宋万 of the Chunqiu.</p></note>
+               <listEvent><event><p>682 BC</p></event></listEvent>
+            </person>
+
+            <person n="383">
+               <persName><name>Prince You of Song 宋公子游</name><roleName>Prince of Song</roleName><forename/><nameLink/><surname/><addName>游; 子游; 公子游</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>A prince of Song, set up as ruler by Nangong Changwan.</p></note>
+               <listEvent><event><p>682 BC</p></event></listEvent>
+            </person>
+
+            <person n="384">
+               <persName><name>Xiao Shu Daxin 萧叔大心</name><roleName></roleName><forename/><nameLink/><surname/><addName>萧叔; 大心</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>The Grand Master who held Xiao, a settlement of Song (Du Yu); the Shu of Xiao 萧叔 of the Chunqiu.</p></note>
+               <listEvent><event><p>682 BC</p></event></listEvent>
+            </person>
+
+            <person n="385">
+               <persName><name>Duke Huan of Song 宋桓公</name><roleName>Duke of Song</roleName><forename/><nameLink/><surname/><addName>御说; 公子御说; 桓公</addName><genName/></persName>
+               <nationality>Song</nationality>
+               <note xml:lang="eng"><p>Duke of Song, son of Duke Zhuang (Du Yu) and younger brother of Duke Min; personal name Yuyue 御说, where Lu Deming gives 说 the pronunciation of 悦, yue.</p></note>
+               <listEvent><event><p>682 BC</p></event></listEvent>
+            </person>
+
+            <person n="386">
+               <persName><name>King Xi of Zhou 周僖王</name><roleName>King of Zhou</roleName><forename/><nameLink/><surname/><addName>胡齐; 太子胡齐; 僖王; 釐王</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>King of Zhou, son and successor of King Zhuang; personal name Huqi 胡齐. The Shiji writes his title 釐王.</p></note>
+               <listEvent><event><p>682 BC</p></event></listEvent>
+            </person>
+
+            <person n="387">
+               <persName><name>Shan Bo 单伯</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Zhou (Du Yu); 单 is read Shan.</p></note>
+               <listEvent><event><p>680 BC</p></event></listEvent>
+            </person>
+
+            <person n="388">
+               <persName><name>Fu Xia 傅瑕</name><roleName></roleName><forename/><nameLink/><surname/><addName>甫假</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Zheng (Du Yu); written 甫假 in the Shiji.</p></note>
+               <listEvent><event><p>680 BC</p></event></listEvent>
+            </person>
+
+            <person n="389">
+               <persName><name>Duke De of Qin 秦德公</name><roleName>Duke of Qin</roleName><forename/><nameLink/><surname/><addName>德公</addName><genName/></persName>
+               <nationality>Qin</nationality>
+               <note xml:lang="eng"><p>Duke of Qin, younger brother and successor of Duke Wu.</p></note>
+               <listEvent><event><p>678 BC</p></event></listEvent>
+            </person>
+
+            <person n="390">
+               <persName><name>King Hui of Zhou 周惠王</name><roleName>King of Zhou</roleName><forename/><nameLink/><surname/><addName>阆; 太子阆; 惠王</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>King of Zhou, son and successor of King Xi; personal name Lang 阆.</p></note>
+               <listEvent><event><p>677 BC</p></event></listEvent>
+            </person>
+
+            <person n="391">
+               <persName><name>Yan Ao 阎敖</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Chu (Du Yu), set to govern Nuochu.</p></note>
+               <listEvent><event><p>676 BC</p></event></listEvent>
+            </person>
+
+            <person n="392">
+               <persName><name>Duke Xuan of Qin 秦宣公</name><roleName>Duke of Qin</roleName><forename/><nameLink/><surname/><addName>宣公</addName><genName/></persName>
+               <nationality>Qin</nationality>
+               <note xml:lang="eng"><p>Duke of Qin, eldest son and successor of Duke De.</p></note>
+               <listEvent><event><p>676 BC</p></event></listEvent>
+            </person>
+
+            <person n="393">
+               <persName><name>Yu Quan 鬻拳</name><roleName>Chief Gatekeeper of Chu</roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>Chief Gatekeeper of Chu (Du Yu).</p></note>
+               <listEvent><event><p>675 BC</p></event></listEvent>
+            </person>
+
+            <person n="394">
+               <persName><name>Wei Guo 蔿国</name><roleName></roleName><forename/><nameLink/><surname/><addName>蒍国; 子国</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Zhou (Du Yu), tutor of Prince Tui; written 蒍国 in the Zuozhuan.</p></note>
+               <listEvent><event><p>675 BC</p></event></listEvent>
+            </person>
+
+            <person n="395">
+               <persName><name>Bian Bo 边伯</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Zhou (Du Yu).</p></note>
+               <listEvent><event><p>675 BC</p></event></listEvent>
+            </person>
+
+            <person n="396">
+               <persName><name>Shi Su 石速</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>The King's steward (膳夫), a gentleman (士) and not one of the Grand Masters, in Du Yu's reading.</p></note>
+               <listEvent><event><p>675 BC</p></event></listEvent>
+            </person>
+
+            <person n="397">
+               <persName><name>Ziqin Zhugui 子禽祝跪</name><roleName></roleName><forename/><nameLink/><surname/><addName>子禽; 祝跪</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>Named in the Zuozhuan among those who rose for Prince Tui; Du Yu's count of the five Grand Masters makes Ziqin and Zhugui two men.</p></note>
+               <listEvent><event><p>675 BC</p></event></listEvent>
+            </person>
+
+            <person n="398">
+               <persName><name>Prince Tui 王子颓</name><roleName>Prince of Zhou</roleName><forename/><nameLink/><surname/><addName>颓; 子颓; 王子穨</addName><genName/></persName>
+               <nationality>Zhou</nationality>
+               <note xml:lang="eng"><p>A son of King Zhuang of Zhou by the consort Yao 姚, and so uncle of King Hui; the Shiji writes 穨 and makes him a younger brother of King Xi.</p></note>
+               <listEvent><event><p>675 BC</p></event></listEvent>
+            </person>
+
+            <person n="399">
+               <persName><name>Prince Jie of Lu 鲁公子结</name><roleName>Prince of Lu</roleName><forename/><nameLink/><surname/><addName>结; 公子结</addName><genName/></persName>
+               <nationality>Lu</nationality>
+               <note xml:lang="eng"><p>A Grand Master of Lu (Du Yu).</p></note>
+               <listEvent><event><p>675 BC</p></event></listEvent>
+            </person>
+
+            <person n="400">
+               <persName><name>Marquis Mu of Cai 蔡穆侯</name><roleName>Marquis of Cai</roleName><forename/><nameLink/><surname/><addName>肸; 穆侯; 缪侯</addName><genName/></persName>
+               <nationality>Cai</nationality>
+               <note xml:lang="eng"><p>Marquis of Cai, son and successor of Marquis Ai; personal name Xi 肸. The Shiji writes his title 缪侯.</p></note>
+               <listEvent><event><p>675 BC</p></event></listEvent>
+            </person>
+
+            <person n="401">
+               <persName><name>Chou, Duke of Guo 虢公丑</name><roleName>Duke of Guo</roleName><forename/><nameLink/><surname/><addName>丑; 虢叔; 虢公</addName><genName/></persName>
+               <nationality>Guo</nationality>
+               <note xml:lang="eng"><p>Duke of Guo 虢 and a minister of the King, the Guo Shu 虢叔 of the Zuozhuan under Duke Zhuang's twentieth and twenty-first years, where Du Yu takes Shu as his courtesy name; the Zuozhuan names a Duke of Guo Chou 丑 under Duke Xi's fifth year.</p></note>
+               <listEvent><event><p>673 BC</p></event></listEvent>
+            </person>
+
+            <person n="402">
+               <persName><name>Duke Wen of Zheng 郑文公</name><roleName>Duke of Zheng</roleName><forename/><nameLink/><surname/><addName>捷; 踕; 太子捷; 文公</addName><genName/></persName>
+               <nationality>Zheng</nationality>
+               <note xml:lang="eng"><p>Duke of Zheng, son and successor of Duke Li; personal name Jie 捷, written 踕 in the Shiji.</p></note>
+               <listEvent><event><p>673 BC</p></event></listEvent>
+            </person>
+
+            <person n="403">
+               <persName><name>Heir Apparent Yukou of Chen 陈太子御寇</name><roleName>Heir Apparent of Chen</roleName><forename/><nameLink/><surname/><addName>御寇; 太子御寇; 公子御寇</addName><genName/></persName>
+               <nationality>Chen</nationality>
+               <note xml:lang="eng"><p>Heir Apparent of Duke Xuan of Chen; the Chunqiu calls him Prince Yukou.</p></note>
+               <listEvent><event><p>672 BC</p></event></listEvent>
+            </person>
+
+            <person n="404">
+               <persName><name>Prince Wan of Chen 陈公子完</name><roleName>Prince of Chen</roleName><forename/><nameLink/><surname/><addName>完; 公子完; 敬仲; 陈完</addName><genName/></persName>
+               <nationality>Chen</nationality>
+               <note xml:lang="eng"><p>A son of Duke Li of Chen; posthumous name Jingzhong 敬仲.</p></note>
+               <listEvent><event><p>672 BC</p></event></listEvent>
+            </person>
+
+            <person n="405">
+               <persName><name>Li Ji 骊姬</name><roleName></roleName><forename/><nameLink/><surname/><addName></addName><genName/></persName>
+               <nationality>Jin</nationality>
+               <note xml:lang="eng"><p>A daughter of the Li Rong, taken by Duke Xian of Jin.</p></note>
+               <listEvent><event><p>672 BC</p></event></listEvent>
+            </person>
+
+            <person n="406">
+               <persName><name>Ziyuan 子元</name><roleName>Chief Minister of Chu</roleName><forename/><nameLink/><surname/><addName>令尹子元; 公子元</addName><genName/></persName>
+               <nationality>Chu</nationality>
+               <note xml:lang="eng"><p>Chief Minister of Chu, younger brother of King Wen (Du Yu).</p></note>
+               <listEvent><event><p>672 BC</p></event></listEvent>
+            </person>
+
+            <person n="407">
+               <persName><name>Heir Apparent Ji of Cao 曹太子羁</name><roleName>Heir Apparent of Cao</roleName><forename/><nameLink/><surname/><addName>羁; 曹羁; 太子羁</addName><genName/></persName>
+               <nationality>Cao</nationality>
+               <note xml:lang="eng"><p>The Cao Ji 曹羁 of the Chunqiu, whom Du Yu takes as the heir of Duke Zhuang of Cao.</p></note>
+               <listEvent><event><p>671 BC</p></event></listEvent>
             </person>
 
 </listPerson>

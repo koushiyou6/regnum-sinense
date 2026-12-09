@@ -1831,6 +1831,48 @@
                <sense n="1"><def>a high office of early Qin; later the name of the eighteenth of the twenty Qin ranks of merit.</def></sense><note/></entry>
          </superEntry>
 
+         <superEntry n="309">
+            <entry xml:lang="zho"><form><orth>莫敖</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>Mo'ao</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a high office of Chu (Du Yu).</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="310">
+            <entry xml:lang="zho"><form><orth>山戎</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Mountain Rong</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a Rong people of the mountains north of Yan.</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="311">
+            <entry xml:lang="zho"><form><orth>彭戏氏</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Pengxi clan</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a Rong people (Zhengyi), which places them at the old Fortress of Pengya 彭衙 in Tongzhou; modern Baishui, Weinan, Shaanxi.</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="312">
+            <entry xml:lang="zho"><form><orth>三族</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>three clans</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>the kin of an offender put to death with him; the commentators differ on which three sets of kin are meant.</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="313">
+            <entry xml:lang="zho"><form><orth>附庸</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>dependency</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a small domain attached to a larger state, without standing of its own among the Lords.</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="314">
+            <entry xml:lang="zho"><form><orth>狐氏</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>the Hu clan</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>a clan of the Rong, the Great Rong 大戎 of the Zuozhuan, who Du Yu says were descendants of Tangshu living among the Rong and Di.</def></sense><note/></entry>
+         </superEntry>
+
+         <superEntry n="315">
+            <entry xml:lang="zho"><form><orth>大阍</orth></form><gramGrp><pos>n</pos></gramGrp><sense n="1"><def/></sense></entry>
+            <entry xml:lang="eng"><form><orth>Chief Gatekeeper</orth></form><gramGrp><pos>n</pos></gramGrp>
+               <sense n="1"><def>the officer of Chu in charge of the gates; Du Yu likens him to the Colonel of the Gates of the Fortress 城门校尉 of his own day.</def></sense><note/></entry>
+         </superEntry>
+
       </body>
    </text>
 </TEI>

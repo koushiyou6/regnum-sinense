@@ -7,4 +7,5 @@
    <glyph char="&#xE001;" id="mou" reading="mou" alt="the graph of the Moufang, 中 with a doubled vertical stroke"/>
    <glyph char="𰒦" id="dong" reading="dong" alt="𰒦 (戈 enclosing 冬)"/>
    <glyph char="&#xE002;" id="da" reading="da" alt="the Chu-slip graph of King Wu of Chu's name, with 舌 at the upper left and 奚 at the right"/>
+   <glyph char="&#xE003;" id="guo" reading="guo" alt="the graph of the state of Guo, 冎 over 言 with 阝 at the right, a form of 过"/>
 </glyphs>

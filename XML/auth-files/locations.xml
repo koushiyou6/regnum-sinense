@@ -2741,7 +2741,7 @@
                <placeName><settlement type="settlement">Mian 免</settlement></placeName>
                <country/><region>Chu</region>
                <location><geo/></location>
-               <note xml:lang="eng">a seat of the rulers of Chu, to which King Wu moved from Xiao 宵; known from the Chu Ju of the Tsinghua slips. Its site is disputed.</note>
+               <note xml:lang="eng">a seat of the rulers of Chu, to which King Wu moved from Xiao 宵, also called Mianying 免郢; King Wen, who moved to it again, renamed it Fuqiu 福丘. Known from the Chu Ju of the Tsinghua slips. Its site is disputed.</note>
             </place>
 
             <place n="391">
@@ -2791,6 +2791,580 @@
                <country/><region></region>
                <location><geo/></location>
                <note xml:lang="eng">the name of a state (Du Yu), near Jin; generally placed south-west of modern Xiangfen, Linfen, Shanxi.</note>
+            </place>
+
+            <place n="398">
+               <placeName><settlement type="settlement">Pusao 蒲骚</settlement></placeName>
+               <country/><region>Yun</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Yun (Du Yu), who does not place it; generally placed north-west of modern Yingcheng, Xiaogan, Hubei.</note>
+            </place>
+
+            <place n="399">
+               <placeName><settlement type="state">Yun 郧</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state east of Han River. Du Yu: south-east of Yundu County in Jiangxia, where there is a Yuncheng 郧城; about modern Jingshan and Anlu, Hubei.</note>
+            </place>
+
+            <place n="400">
+               <placeName><settlement type="state">Er 贰</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the name of a state (Du Yu), who does not place it; generally placed about modern Guangshui, Suizhou, Hubei.</note>
+            </place>
+
+            <place n="401">
+               <placeName><settlement type="state">Zhen 轸</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the name of a state (Du Yu), who does not place it; generally placed west of modern Yingcheng, Xiaogan, Hubei.</note>
+            </place>
+
+            <place n="402">
+               <placeName><settlement type="state">Zhou 州</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state on the middle Yangtze. Du Yu: south-east of Huarong County in Nan Commandery; about modern Jianli, Jingzhou, Hubei. Not the Zhou 州 whose seat was Chunyu.</note>
+            </place>
+
+            <place n="403">
+               <placeName><settlement type="state">Tang 唐</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state subject to Chu (Du Yu), who places it at Shangtang Township 上唐乡, south-east of Anchang County in Yiyang; north-west of modern Suizhou, Hubei.</note>
+            </place>
+
+            <place n="404">
+               <placeName><settlement type="state">Jiao 绞</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the name of a state (Du Yu), who does not place it; generally placed north-west of modern Yunyang, Shiyan, Hubei.</note>
+            </place>
+
+            <place n="405">
+               <placeName><settlement type="state">Luo 罗</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Xiong surname. Du Yu: in the hills west of Yicheng County, afterwards moved to Zhijiang County in Nan Commandery; modern Yicheng, Xiangyang, Hubei.</note>
+            </place>
+
+            <place n="406">
+               <placeName><settlement type="state">Lu 卢</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the Lu Rong 卢戎 of the Zuozhuan, southern Man (Du Yu); generally placed at the Zhonglu County 中卢县 of Han, about modern Nanzhang, Xiangyang, Hubei.</note>
+            </place>
+
+            <place n="407">
+               <placeName><settlement type="place">Qu Gate 渠门</settlement></placeName>
+               <country/><region>Zheng</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a gate of the Fortress of Zheng (Du Yu).</note>
+            </place>
+
+            <place n="408">
+               <placeName><settlement type="settlement">Niushou 牛首</settlement></placeName>
+               <country/><region>Zheng</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Zheng (Du Yu), on its eastern outskirts in the Zuozhuan.</note>
+            </place>
+
+            <place n="409">
+               <placeName><settlement type="city">Ji 蓟</settlement></placeName>
+               <country/><region>Yan</region>
+               <location><geo/></location>
+               <note xml:lang="eng">the capital of Yan, also called Jicheng 蓟城; modern Beijing.</note>
+            </place>
+
+            <place n="410">
+               <placeName><settlement type="settlement">Linyi 临易</settlement></placeName>
+               <country/><region>Yan</region>
+               <location><geo/></location>
+               <note xml:lang="eng">the seat to which Marquis Huan of Yan moved, in the Shiben. Song Zhong: Yi County 易县 in Hejian; modern Xiongxian, Baoding, Hebei.</note>
+            </place>
+
+            <place n="411">
+               <placeName><settlement type="settlement">Chaifu 柴夫</settlement></placeName>
+               <country/><region>Yan</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Yan (Wei Zhao), named with Feigou in the Guoyu; the commentaries give no location.</note>
+            </place>
+
+            <place n="412">
+               <placeName><settlement type="settlement">Feigou 吠狗</settlement></placeName>
+               <country/><region>Yan</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Yan (Wei Zhao), named with Chaifu in the Guoyu; the commentaries give no location.</note>
+            </place>
+
+            <place n="413">
+               <placeName><settlement type="state">Han 韩</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the state of the Marquis of Han of the ode Han Yi 韩奕. Wang Su, quoted in the Shuijing zhu under Sheng River, places a Hanhoucheng 韩侯城 in Fangcheng County in Zhuo Commandery; modern Gu'an, Langfang, Hebei. Not the Han of the Warring States.</note>
+            </place>
+
+            <place n="414">
+               <placeName><settlement type="mountain">Huashan 华山</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the mountain south of Wei River at modern Huayin, Weinan, Shaanxi.</note>
+            </place>
+
+            <place n="415">
+               <placeName><settlement type="region">Heyang 河阳</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the land on the north bank of the Yellow River opposite Luoyang. Du Yu: there is a Heyang County in Henei; modern Mengzhou, Jiaozuo, Henan.</note>
+            </place>
+
+            <place n="416">
+               <placeName><settlement type="settlement">Li 栎</settlement></placeName>
+               <country/><region>Zheng</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a second capital of Zheng (Du Yu), who places it at Yangdi County in Henan; modern Yuzhou, Xuchang, Henan.</note>
+            </place>
+
+            <place n="417">
+               <placeName><settlement type="place">Xi 奚</settlement></placeName>
+               <country/><region>Lu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Lu (Du Yu), who does not place it; generally placed south of modern Tengzhou, Zaozhuang, Shandong.</note>
+            </place>
+
+            <place n="418">
+               <placeName><settlement type="settlement">Tang 唐</settlement></placeName>
+               <country/><region>Lu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Lu, written 棠 in the Guoyu (Wei Zhao). Du Yu: there is a Wutang Pavilion 武唐亭 north of Fangyu County in Gaoping; modern Yutai, Jining, Shandong. Not the state of Tang near Sui.</note>
+            </place>
+
+            <place n="419">
+               <placeName><settlement type="settlement">Qian 潜</settlement></placeName>
+               <country/><region>Lu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Lu (Du Yu, Wei Zhao); the commentaries give no location.</note>
+            </place>
+
+            <place n="420">
+               <placeName><settlement type="place">Shouzhi 首止</settlement></placeName>
+               <country/><region>Wey</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place of Wey. Du Yu: there is a Shou Township 首乡 south-east of Xiangyi County in Chenliu; modern Suixian, Shangqiu, Henan.</note>
+            </place>
+
+            <place n="421">
+               <placeName><settlement type="settlement">Ping 郱</settlement></placeName>
+               <country/><region>Ji 纪</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Ji 纪. Du Yu: south-east of Linqu County in Dongguan; modern Linqu, Weifang, Shandong.</note>
+            </place>
+
+            <place n="422">
+               <placeName><settlement type="settlement">Zi 鄑</settlement></placeName>
+               <country/><region>Ji 纪</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Ji 纪. Du Yu: there is a Zicheng 訾城 west of Duchang County in Beihai; modern Changyi, Weifang, Shandong.</note>
+            </place>
+
+            <place n="423">
+               <placeName><settlement type="settlement">Wu 郚</settlement></placeName>
+               <country/><region>Ji 纪</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Ji 纪. Du Yu: south-east of Zhuxu County; modern Anqiu, Weifang, Shandong.</note>
+            </place>
+
+            <place n="424">
+               <placeName><settlement type="state">Lai 莱</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Shandong peninsula, the land of the Laiyi. Du Yu: Huang County in Donglai; modern Longkou, Yantai, Shandong.</note>
+            </place>
+
+            <place n="425">
+               <placeName><settlement type="state">Yuyuqiu 於余丘</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the name of a state (Du Yu), written 于余丘 in the Chunqiu; the commentaries give no location.</note>
+            </place>
+
+            <place n="426">
+               <placeName><settlement type="settlement">Xi 酅</settlement></placeName>
+               <country/><region>Ji 纪</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Ji 纪. Du Yu: in Dong'anping County in the state of Qi; east of modern Linzi, Zibo, Shandong.</note>
+            </place>
+
+            <place n="427">
+               <placeName><settlement type="state">Jun 麇</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state on the upper Han River, whose places Fangzhu 防渚 and Xixue 锡穴 the Zuozhuan names under Duke Wen's eleventh year; generally placed about modern Yunyang, Shiyan, Hubei.</note>
+            </place>
+
+            <place n="428">
+               <placeName><settlement type="state">Peng 彭</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state; the commentaries give no location. The Zuozhuan names a Peng River 彭水 on the road from Chu to Jiao, which Du Yu places in Changwei County in Xincheng, about modern Fangxian, Shiyan, Hubei.</note>
+            </place>
+
+            <place n="429">
+               <placeName><settlement type="state">Shen 申</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the state of the Jiang surname settled in the Nanyang basin under King Xuan, the Southern Shen 南申. Du Yu: Wan County in Nanyang; modern Nanyang, Henan.</note>
+            </place>
+
+            <place n="430">
+               <placeName><settlement type="region">Donglai 东莱</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the country of the Lai in the east of the Shandong peninsula, the Donglai Commandery of Han; about modern Yantai, Shandong.</note>
+            </place>
+
+            <place n="431">
+               <placeName><settlement type="settlement">Jiaoying 湫郢</settlement></placeName>
+               <country/><region>Chu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a seat of the kings of Chu, known from the Chu Ju of the Tsinghua slips; generally taken as the Jiao 湫 of the Zuozhuan, where Du Yu places a Jiaocheng 湫城 south-east of Ruo County in Nan Commandery, about modern Yicheng and Zhongxiang, Hubei. Lu Deming gives 湫 the reading 子小反, jiao.</note>
+            </place>
+
+            <place n="432">
+               <placeName><settlement type="state">Yang 养</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state between Huai River and Han River, written 羕 in bronze inscriptions; generally placed about modern Tongbai, Nanyang, Henan, where a Spring and Autumn tomb with the bronzes of a lord of Yang was found at Yuehe.</note>
+            </place>
+
+            <place n="433">
+               <placeName><settlement type="state">Pan 番</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state between Huai River and Han River, written 番 in bronze inscriptions and 潘 in the transmitted texts; generally placed about modern Gushi, Xinyang, Henan.</note>
+            </place>
+
+            <place n="434">
+               <placeName><settlement type="state">Fan 樊</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state between Huai River and Han River, known from the bronzes of the tomb of Kui, Lord of Fan 樊君夔, at Pingqiao, Xinyang, Henan. Not the Fan of the royal domain.</note>
+            </place>
+
+            <place n="435">
+               <placeName><settlement type="state">Li 厉</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state allied to Chu (Du Yu), who places it at Li Township 厉乡, north of Sui County in Yiyang; north of modern Suizhou, Hubei.</note>
+            </place>
+
+            <place n="436">
+               <placeName><settlement type="settlement">Tai 台</settlement></placeName>
+               <country/><region>Wey</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Wey (Wei Zhao), named in the Guoyu with Yuan, Gu and Qili; the commentaries give no location.</note>
+            </place>
+
+            <place n="437">
+               <placeName><settlement type="settlement">Yuan 原</settlement></placeName>
+               <country/><region>Wey</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Wey (Wei Zhao), named in the Guoyu with Tai, Gu and Qili; the commentaries give no location. Not the Yuan at the foot of Taihangshan.</note>
+            </place>
+
+            <place n="438">
+               <placeName><settlement type="settlement">Gu 姑</settlement></placeName>
+               <country/><region>Wey</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Wey (Wei Zhao), named in the Guoyu with Tai, Yuan and Qili; the commentaries give no location.</note>
+            </place>
+
+            <place n="439">
+               <placeName><settlement type="settlement">Qili 漆里</settlement></placeName>
+               <country/><region>Wey</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a settlement of Wey (Wei Zhao), named in the Guoyu with Tai, Yuan and Gu; the commentaries give no location.</note>
+            </place>
+
+            <place n="440">
+               <placeName><settlement type="settlement">Fanying 樊郢</settlement></placeName>
+               <country/><region>Chu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a seat of the kings of Chu, known from the Chu Ju of the Tsinghua slips; generally placed at Fancheng, Xiangyang, Hubei.</note>
+            </place>
+
+            <place n="441">
+               <placeName><settlement type="state">Lü 吕</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Jiang surname in the Nanyang basin. Xu Guang: west of Wan County in Nanyang; west of modern Nanyang, Henan. Not the Lü of the Shanxi region.</note>
+            </place>
+
+            <place n="442">
+               <placeName><settlement type="state">Zeng 缯</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state on the north-east edge of the Nanyang basin; the Zuozhuan, under Duke Ai's fourth year, names a Zeng Pass 缯关 beyond Fangcheng, generally placed about modern Fangcheng, Nanyang, Henan.</note>
+            </place>
+
+            <place n="443">
+               <placeName><settlement type="state">E 噩</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the state of E in its later seat, the Xi'e 西鄂 (Western E) of Nanyang Commandery in Han times; its cemetery of the late Western Zhou and early Spring and Autumn period lies at Xiaxiangpu, north of Nanyang, Henan.</note>
+            </place>
+
+            <place n="444">
+               <placeName><settlement type="state">Lesser Guo 小虢</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the Guo that remained in the west. Ban Gu, quoted in the Jijie: Western Guo was in Yongzhou; the Kuodi zhi, quoted in the Zhengyi: the old Fortress of Guo is forty li east of Chencang County in Qizhou; modern Baoji, Shaanxi.</note>
+            </place>
+
+            <place n="445">
+               <placeName><settlement type="place">Ganshi 乾时</settlement></placeName>
+               <country/><region>Qi</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Qi. Du Yu: Shi River 时水 in Le'an runs in a side channel that dries up in drought, and so is called Ganshi, the dry Shi; west of modern Linzi, Zibo, Shandong.</note>
+            </place>
+
+            <place n="446">
+               <placeName><settlement type="place">Tangfu 堂阜</settlement></placeName>
+               <country/><region>Qi</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Qi. Du Yu: there is a Yiwu Pavilion 夷吾亭 north-west of Mengyin County in Dongguan; modern Mengyin, Linyi, Shandong.</note>
+            </place>
+
+            <place n="447">
+               <placeName><settlement type="state">Yan 淹</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the land of the Lord of Yan 淹君 of the Yuejueshu, which places it at the southern Fortress of Piling County; identified with the Yancheng 淹城 site at Wujin, Changzhou, Jiangsu.</note>
+            </place>
+
+            <place n="448">
+               <placeName><settlement type="state">Gan 干</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state north of the Yangtze, written 干 and 邗, Han; the Guanzi speaks of a war between Wu and Gan. Its seat is placed at modern Yangzhou, Jiangsu, where Wu afterwards fortified Han 邗.</note>
+            </place>
+
+            <place n="449">
+               <placeName><settlement type="place">Changshao 长勺</settlement></placeName>
+               <country/><region>Lu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Lu (Du Yu), who does not place it; generally placed north-east of modern Laiwu, Jinan, Shandong.</note>
+            </place>
+
+            <place n="450">
+               <placeName><settlement type="place">Chengqiu 乘丘</settlement></placeName>
+               <country/><region>Lu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Lu (Du Yu), who does not place it; generally placed north-west of modern Yanzhou, Jining, Shandong.</note>
+            </place>
+
+            <place n="451">
+               <placeName><settlement type="place">Shen 莘</settlement></placeName>
+               <country/><region>Cai</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Cai (Du Yu), who does not place it; written 新 in the Xinian of the Tsinghua slips.</note>
+            </place>
+
+            <place n="452">
+               <placeName><settlement type="state">Guo </settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state taken by Qi; its name is written with a graph of 冎 over 言 beside 阝, a form of 过. Du Yu places the Guo 过 of the Zuozhuan at Guo Township 过乡 in Ye County in Donglai; modern Laizhou, Yantai, Shandong.</note>
+            </place>
+
+            <place n="453">
+               <placeName><settlement type="state">Feng 夆</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state north of Ji River, written 夆 in bronze inscriptions and 逢, read Pang, in the transmitted texts; its bronzes were found at Liutaizi, Jiyang, Jinan, Shandong.</note>
+            </place>
+
+            <place n="454">
+               <placeName><settlement type="state">Lingfu 霝父</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state near Qi; the commentaries do not place it.</note>
+            </place>
+
+            <place n="455">
+               <placeName><settlement type="settlement">Maiqiu 麦丘</settlement></placeName>
+               <country/><region>Qi</region>
+               <location><geo/></location>
+               <note xml:lang="eng">the Maiqiu of the story of Duke Huan of Qi and the old man of Maiqiu; generally placed north-west of modern Shanghe, Jinan, Shandong.</note>
+            </place>
+
+            <place n="456">
+               <placeName><settlement type="place">Zi 鄑</settlement></placeName>
+               <country/><region>Lu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Lu (Du Yu), who does not place it. Not the Zi of Ji 纪.</note>
+            </place>
+
+            <place n="457">
+               <placeName><settlement type="place">Beixing 北杏</settlement></placeName>
+               <country/><region>Qi</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Qi (Du Yu), who does not place it; generally placed at modern Dong'e, Liaocheng, Shandong.</note>
+            </place>
+
+            <place n="458">
+               <placeName><settlement type="state">Sui 遂</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state. Du Yu: north-east of Sheqiu County in Jibei; north-west of modern Ningyang, Tai'an, Shandong.</note>
+            </place>
+
+            <place n="459">
+               <placeName><settlement type="state">Ying 应</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Ji surname, of a son of King Wu. Du Yu: south-west of Chengfu County; its cemetery lies at Pingdingshan, Henan.</note>
+            </place>
+
+            <place n="460">
+               <placeName><settlement type="state">Bulang 不羹</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a small state on the upper Ru River, afterwards the site of Fortresses of Chu. Du Yu: there is a Bulang Fortress 不羹城 south-east of Xiangcheng County and a Bulang Pavilion 不羹亭 north-west of Dingling; about modern Xiangcheng and Wuyang, Henan. Lu Deming: 羹 has the old reading 郎, lang.</note>
+            </place>
+
+            <place n="461">
+               <placeName><settlement type="settlement">Juan 鄄</settlement></placeName>
+               <country/><region>Wey</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place of Wey. Du Yu: Juancheng in Dong Commandery; modern Juancheng, Heze, Shandong.</note>
+            </place>
+
+            <place n="462">
+               <placeName><settlement type="state">Lesser Zhu 小邾</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a dependent state (Du Yu), first called Ni 郳 and afterwards Lesser Zhu (Lu Deming). Du Yu: there is a Nicheng 郳城 north-east of Changlü County in Donghai; east of modern Tengzhou, Zaozhuang, Shandong.</note>
+            </place>
+
+            <place n="463">
+               <placeName><settlement type="place">Long Wall of Chu 楚长城</settlement></placeName>
+               <country/><region>Chu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">the line of walls along the hills on the north and east of the Nanyang basin, the Fangcheng 方城 of the Zuozhuan.</note>
+            </place>
+
+            <place n="464">
+               <placeName><settlement type="place">You 幽</settlement></placeName>
+               <country/><region>Song</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Song (Du Yu), who does not place it.</note>
+            </place>
+
+            <place n="465">
+               <placeName><settlement type="settlement">Yi 夷</settlement></placeName>
+               <country/><region>Zhou</region>
+               <location><geo/></location>
+               <note xml:lang="eng">the holding of Yi Guizhu 夷诡诸, a Grand Master of Zhou (Du Yu), who does not place it. Not the state of Yi 夷 in the east.</note>
+            </place>
+
+            <place n="466">
+               <placeName><settlement type="settlement">Weiying 为郢</settlement></placeName>
+               <country/><region>Chu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a seat of the kings of Chu, known from the Chu Ju of the Tsinghua slips. Its site is disputed.</note>
+            </place>
+
+            <place n="467">
+               <placeName><settlement type="state">Yang 杨</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Ji surname in the Fen valley, the Yangshi County 杨氏县 of Pingyang in Han times; modern Hongtong, Linfen, Shanxi.</note>
+            </place>
+
+            <place n="468">
+               <placeName><settlement type="river">Fen River 汾水</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the Fen, the river of central and southern Shanxi, a tributary of the Yellow River.</note>
+            </place>
+
+            <place n="469">
+               <placeName><settlement type="state">Shen 沈</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">one of the four states of the Fen valley descended from Taitai 台骀, the spirit of the Fen (Du Yu); the commentaries give no location.</note>
+            </place>
+
+            <place n="470">
+               <placeName><settlement type="state">Si 姒</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">one of the four states of the Fen valley descended from Taitai 台骀, the spirit of the Fen (Du Yu); the commentaries give no location.</note>
+            </place>
+
+            <place n="471">
+               <placeName><settlement type="state">Ru 蓐</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">one of the four states of the Fen valley descended from Taitai 台骀, the spirit of the Fen (Du Yu); the commentaries give no location.</note>
+            </place>
+
+            <place n="472">
+               <placeName><settlement type="state">Huang 黄</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">one of the four states of the Fen valley descended from Taitai 台骀, the spirit of the Fen (Du Yu); the commentaries give no location. Not the Huang on Huai River.</note>
+            </place>
+
+            <place n="473">
+               <placeName><settlement type="region">Hexi 河西</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the land west of the Yellow River's southward course, between the River and the Luo River of Shaanxi.</note>
+            </place>
+
+            <place n="474">
+               <placeName><settlement type="settlement">Nuochu 那处</settlement></placeName>
+               <country/><region>Chu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Chu. Du Yu: there is a Nuokou Fortress 那口城 south-east of Bian County in Nan Commandery; modern Jingmen, Hubei. Lu Deming gives 那 the reading 乃多反, nuo.</note>
+            </place>
+
+            <place n="475">
+               <placeName><settlement type="place">Jin 津</settlement></placeName>
+               <country/><region>Chu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Chu. Du Yu: some say there is a Jin Township 津乡 in Jiangling County; about modern Jingzhou, Hubei.</note>
+            </place>
+
+            <place n="476">
+               <placeName><settlement type="state">Huang 黄</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">a state of the Ying surname on Huai River. Du Yu: Yiyang County; modern Huangchuan, Xinyang, Henan.</note>
+            </place>
+
+            <place n="477">
+               <placeName><settlement type="place">Jiling 踖陵</settlement></placeName>
+               <country/><region>Huang</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a place in Huang (Du Yu), who does not place it.</note>
+            </place>
+
+            <place n="478">
+               <placeName><settlement type="settlement">Ruoying 鄀郢</settlement></placeName>
+               <country/><region>Chu</region>
+               <location><geo/></location>
+               <note xml:lang="eng">a seat of the rulers of Chu, known from the Chu Ju of the Tsinghua slips. Its site is disputed.</note>
+            </place>
+
+            <place n="479">
+               <placeName><settlement type="region">Weiyang 渭阳</settlement></placeName>
+               <country/><region></region>
+               <location><geo/></location>
+               <note xml:lang="eng">the north bank of Wei River.</note>
             </place>
 
 </listPlace>
